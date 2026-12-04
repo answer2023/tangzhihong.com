@@ -452,13 +452,13 @@ const Products = () => /*#__PURE__*/React.createElement("section", {
   className: "product-tile-meta"
 }, /*#__PURE__*/React.createElement("h3", null, "JotBee"), /*#__PURE__*/React.createElement("span", {
   className: "product-tile-platform"
-}, "iOS \xB7 macOS \xB7 v1.4.0"))), /*#__PURE__*/React.createElement("div", {
+}, "iOS \xB7 macOS \xB7 v1.4.1"))), /*#__PURE__*/React.createElement("div", {
   className: "product-tile-tagline"
 }, "\u968F\u624B\u8BB0\u5F55\uFF0C\u917F\u9020\u751F\u6D3B\u3002"), /*#__PURE__*/React.createElement("p", {
   className: "product-tile-desc"
 }, "\u5373\u5F00\u5373\u5199\u7684\u65E5\u8BB0\u672C\u3002\u539F\u751F SwiftUI\uFF0C\u79D2\u5F00\u79D2\u5199\u3002iCloud \u7167\u7247\u540C\u6B65\uFF0CAI Reflect \u6E29\u6696\u56DE\u5E94\u3002"), /*#__PURE__*/React.createElement("div", {
   className: "product-tile-features"
-}, /*#__PURE__*/React.createElement("span", null, "iOS + macOS"), /*#__PURE__*/React.createElement("span", null, "iCloud \u540C\u6B65"), /*#__PURE__*/React.createElement("span", null, "5 \u79CD AI \u5F15\u64CE"), /*#__PURE__*/React.createElement("span", null, "\u65E0\u5185\u8D2D")), /*#__PURE__*/React.createElement("div", {
+}, /*#__PURE__*/React.createElement("span", null, "iOS + macOS"), /*#__PURE__*/React.createElement("span", null, "iCloud \u540C\u6B65"), /*#__PURE__*/React.createElement("span", null, "5 \u79CD AI \u5F15\u64CE"), /*#__PURE__*/React.createElement("span", null, "早期用户 Plus 永久免费")), /*#__PURE__*/React.createElement("div", {
   className: "product-tile-actions"
 }, /*#__PURE__*/React.createElement("span", {
   className: "product-tile-cta"
@@ -508,6 +508,26 @@ const Updates = () => /*#__PURE__*/React.createElement("section", {
 }, "\u6BCF\u4E00\u6B21\u66F4\u65B0\u90FD\u6765\u81EA\u771F\u5B9E\u4F7F\u7528\u4E2D\u7684\u75D2\u70B9\u3002"), /*#__PURE__*/React.createElement("div", {
   className: "updates-timeline"
 }, /*#__PURE__*/React.createElement("div", {
+  className: "update-row"
+}, /*#__PURE__*/React.createElement("div", {
+  className: "update-date"
+}, "即将上线"), /*#__PURE__*/React.createElement("div", {
+  className: "update-content"
+}, /*#__PURE__*/React.createElement("h3", null, "JotBee ", /*#__PURE__*/React.createElement("span", {
+  className: "update-version"
+}, "v1.5.0（审核中）")), /*#__PURE__*/React.createElement("ul", {
+  className: "update-list"
+}, /*#__PURE__*/React.createElement("li", null, "四种照片排版：经典、竖列、拍立得、杂志，同一篇日记换一种排法"), /*#__PURE__*/React.createElement("li", null, "单张照片可以点赞、加星标、写评论，加了星标的照片集中在「我的收藏」"), /*#__PURE__*/React.createElement("li", null, "PDF 导出更好看：第一张照片做封面，照片不裁切，一组照片不拆页"), /*#__PURE__*/React.createElement("li", null, "更流畅：iPhone 和 Mac 滚动、打字、打开笔记本都更顺，照片多也不卡"), /*#__PURE__*/React.createElement("li", null, "推出 JotBee Plus；付费版上线前下载的用户是早期用户，Plus 永久免费，App 自动识别")))), /*#__PURE__*/React.createElement("div", {
+  className: "update-row"
+}, /*#__PURE__*/React.createElement("div", {
+  className: "update-date"
+}, "2026.11.02"), /*#__PURE__*/React.createElement("div", {
+  className: "update-content"
+}, /*#__PURE__*/React.createElement("h3", null, "JotBee ", /*#__PURE__*/React.createElement("span", {
+  className: "update-version"
+}, "v1.4.1")), /*#__PURE__*/React.createElement("ul", {
+  className: "update-list"
+}, /*#__PURE__*/React.createElement("li", null, "9 种界面语言，在设置里随时切换，选完立即生效"), /*#__PURE__*/React.createElement("li", null, "PDF 可以按月或按季度分段导出，带进度、可取消"), /*#__PURE__*/React.createElement("li", null, "正文字体可以自己选；日记时间可以改，同一天的先后顺序也能调"), /*#__PURE__*/React.createElement("li", null, "AI 回顾有 6 种风格可选，也能写自己的提示词")))), /*#__PURE__*/React.createElement("div", {
   className: "update-row"
 }, /*#__PURE__*/React.createElement("div", {
   className: "update-date"
