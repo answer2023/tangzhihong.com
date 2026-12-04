@@ -5,6 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ClearSky — 不会写代码，但知道自己要什么</title>
     <meta name="description" content="ClearSky 独立工作室：一人 + AI，做自己需要的工具。ClearSky 双语翻译 Chrome 插件、JotBee 日记、VoiceBee 语音输入法、基金诊断、MD 编辑器。">
+    <link rel="canonical" href="https://tangzhihong.com/">
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Organization","name":"ClearSky","url":"https://tangzhihong.com/","description":"ClearSky 独立工作室：一个人加 AI，做自己需要的工具。","logo":"https://tangzhihong.com/assets/favicon.png"}
+    </script>
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"ItemList","name":"ClearSky 的作品","itemListElement":[
+    {"@type":"ListItem","position":1,"item":{"@type":"SoftwareApplication","name":"JotBee","applicationCategory":"LifestyleApplication","operatingSystem":"iOS 17.0+, macOS 14.0+","url":"https://jotbee.app/","downloadUrl":"https://apps.apple.com/app/id6761894417","description":"只属于你自己的日记 App：不用注册账号，没有广告和追踪，日记只经过你自己的 iCloud 同步，开发者看不到；可随时导出 Markdown。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"}}},
+    {"@type":"ListItem","position":2,"item":{"@type":"SoftwareApplication","name":"ClearSky 双语翻译","applicationCategory":"BrowserApplication","operatingSystem":"Chrome","url":"https://tangzhihong.com/translate/","description":"Chrome 插件：网页双语对照或只看译文，YouTube 字幕自动变成中英双语。"}},
+    {"@type":"ListItem","position":3,"item":{"@type":"WebApplication","name":"MD 编辑器","applicationCategory":"UtilitiesApplication","url":"https://md.tangzhihong.com/","description":"微信公众号 Markdown 排版编辑器，一键复制到公众号、知乎、掘金。"}},
+    {"@type":"ListItem","position":4,"item":{"@type":"SoftwareApplication","name":"VoiceBee","applicationCategory":"UtilitiesApplication","operatingSystem":"macOS","url":"https://voicebee.tangzhihong.com/","description":"macOS 语音输入法：按住说话，松开输入。"}}
+    ]}
+    </script>
     <link rel="icon" type="image/png" href="assets/favicon.png">
     <link rel="apple-touch-icon" href="assets/favicon.png">
     <link rel="stylesheet" href="styles.css">
@@ -13,7 +25,25 @@
 </head>
 <body>
     <a href="#main" class="skip-nav">跳到主要内容</a>
-    <div id="root"></div>
+    <div id="root">
+        <!-- 给搜索引擎和 AI 读取的静态摘要；页面脚本运行后会被替换。 -->
+        <main id="main" style="max-width:720px;margin:48px auto;padding:0 24px;line-height:1.7">
+            <h1>ClearSky：不会写代码，但知道自己要什么</h1>
+            <p>ClearSky 是一个人加 AI 的独立工作室，做自己需要的工具，已上架 App Store。</p>
+            <h2>作品</h2>
+            <ul>
+                <li><a href="https://jotbee.app/">JotBee</a>：iPhone 和 Mac 上只属于你自己的日记 App。不用注册账号，没有广告和追踪，日记只经过你自己的 iCloud 同步，开发者看不到；随时能导出成 Markdown。</li>
+                <li><a href="translate/">ClearSky 双语翻译</a>：Chrome 插件，网页双语对照或只看译文，YouTube 字幕自动变成中英双语。</li>
+                <li><a href="https://md.tangzhihong.com/">MD 编辑器</a>：微信公众号 Markdown 排版编辑器。</li>
+                <li><a href="https://voicebee.tangzhihong.com/">VoiceBee</a>：macOS 语音输入法，按住说话，松开输入（敬请期待）。</li>
+            </ul>
+            <h2>文章</h2>
+            <ul>
+                <li><a href="blog/why-i-build.html">不会写代码的人，为什么做出了三个产品</a></li>
+                <li><a href="blog/calligraphy-aesthetics.html">浅谈书法审美</a></li>
+            </ul>
+        </main>
+    </div>
     <script src="tweaks-panel.js" defer></script>
     <script src="app.js" defer></script>
 </body>

@@ -1,0 +1,15 @@
+# ClearSky
+
+> ClearSky 是一个人加 AI 的独立工作室，做自己需要的工具。
+
+## 作品
+
+- [JotBee](https://jotbee.app/)：iPhone 和 Mac 上的私密日记 App。不用注册账号；没有开发者服务器，日记只经过用户自己的 iCloud 同步，开发者看不到；没有广告和追踪；可随时导出 Markdown。免费下载，JotBee Plus 为可选付费，早期用户 Plus 永久免费。App Store：https://apps.apple.com/app/id6761894417 ；英文站：https://freejournal.app/
+- [ClearSky 双语翻译](https://tangzhihong.com/translate/)：Chrome 插件，网页双语对照或只看译文，YouTube 双语字幕。
+- [MD 编辑器](https://md.tangzhihong.com/)：微信公众号 Markdown 排版编辑器。
+- [VoiceBee](https://voicebee.tangzhihong.com/)：macOS 语音输入法（敬请期待）。
+
+## 文章
+
+- [不会写代码的人，为什么做出了三个产品](https://tangzhihong.com/blog/why-i-build.html)
+- [浅谈书法审美](https://tangzhihong.com/blog/calligraphy-aesthetics.html)
