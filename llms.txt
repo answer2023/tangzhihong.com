@@ -1,15 +1,26 @@
 # ClearSky
 
-> ClearSky 是一个人加 AI 的独立工作室，做自己需要的工具。
+> ClearSky 独立工作室：一人 + AI，做自己需要的工具。
 
 ## 作品
 
-- [JotBee](https://jotbee.app/)：iPhone 和 Mac 上的私密日记 App。不用注册账号；没有开发者服务器，日记只经过用户自己的 iCloud 同步，开发者看不到；没有广告和追踪；可随时导出 Markdown。免费下载，JotBee Plus 为可选付费，早期用户 Plus 永久免费。App Store：https://apps.apple.com/app/id6761894417 ；英文站：https://freejournal.app/
-- [ClearSky 双语翻译](https://tangzhihong.com/translate/)：Chrome 插件，网页双语对照或只看译文，YouTube 双语字幕。
-- [MD 编辑器](https://md.tangzhihong.com/)：微信公众号 Markdown 排版编辑器。
-- [VoiceBee](https://voicebee.tangzhihong.com/)：macOS 语音输入法（敬请期待）。
+- [ClearSky 双语翻译](https://tangzhihong.com/translate/)：外文网页、外文视频，一个插件读懂。
+- [JotBee](https://jotbee.app)：随手记录，酿造生活。即开即写的日记本，数据留在你的 iCloud。 App Store：https://apps.apple.com/app/id6761894417 ；英文站：https://freejournal.app/
+- [VoiceBee](https://voicebee.tangzhihong.com/)：按住说话，松开输入。macOS 语音输入法，识别在本机完成。
+- [MD 编辑器](https://md.tangzhihong.com/)：Markdown 进，公众号出。
+- [基金诊断](https://fund.jotbee.app)：换 / 观察 / 留，给到能行动的结论。不构成投资建议。
 
 ## 文章
 
-- [不会写代码的人，为什么做出了三个产品](https://tangzhihong.com/blog/why-i-build.html)
-- [浅谈书法审美](https://tangzhihong.com/blog/calligraphy-aesthetics.html)
+- [浅谈书法审美](https://tangzhihong.com/blog/calligraphy-aesthetics.html)：书法的审美不是“好看不好看”一句话能说完：从用笔、结体、章法、墨法到气韵，再到楷行草隶篆各自的尺度。
+- [不会写代码的人，为什么做出了三个产品](https://tangzhihong.com/blog/why-i-build.html)：一个非计算机专业的人，如何用 AI 做出三个产品——JotBee、VoiceBee 与基金诊断的完整故事。
+
+## 更新日志
+
+- [全部更新日志](https://tangzhihong.com/changelog/)
+
+## 在别处
+
+- 微信公众号「唐志宏」：保险行业观察
+- 微信公众号「通往星辰大海」：开发日志
+- 小红书「ClearSky 开发日志」：号 5941564711

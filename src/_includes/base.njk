@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'none'; base-uri 'self'; form-action 'none'">
+<title>{% if title and page.url != "/" %}{{ title }} · {{ site.name }}{% else %}{{ site.name }} · 一个人的工作室{% endif %}</title>
+<meta name="description" content="{{ description or site.description }}">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="/feed.xml">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/serif-900-core.woff2">
+<link rel="stylesheet" href="/css/fonts.css">
+<link rel="stylesheet" href="/css/site.css">
+{% if page.url == "/" %}{% include "ld-home.njk" %}{% endif %}
+{% if tags and "post" in tags %}{% include "ld-post.njk" %}{% endif %}
+</head>
+<body>
+<div class="wrap">
+<nav class="nav" aria-label="主导航">
+  <a href="/" class="brand"><i></i>ClearSky</a>
+  <div class="links">
+    <a href="/#works"{% if nav == "works" %} aria-current="page"{% endif %}>作品</a><a href="/changelog/"{% if nav == "updates" %} aria-current="page"{% endif %}>更新</a><a href="/blog/why-i-build.html"{% if nav == "story" %} aria-current="page"{% endif %}>故事</a><a href="/blog/"{% if nav == "writing" %} aria-current="page"{% endif %}>文章</a><a href="/#elsewhere"{% if nav == "elsewhere" %} aria-current="page"{% endif %}>在别处</a>
+  </div>
+</nav>
+</div>
+<main>
+{{ content | safe }}
+</main>
+{% if not nofooter %}
+<footer class="site-foot">
+  <div class="in">
+    <span class="l"><span>ClearSky · {{ site.author }} · 2026</span><span>本站无统计、无 Cookie、无第三方脚本。</span></span>
+    <span class="r"><a href="mailto:{{ site.email }}" class="inline is-muted">Email</a><a href="/privacy.html" class="inline is-muted">隐私政策</a><a href="/feed.xml" class="inline is-muted">RSS</a></span>
+  </div>
+</footer>
+{% endif %}
+</body>
+</html>

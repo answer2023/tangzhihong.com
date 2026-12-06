@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>ClearSky · 唐志宏</title>
+  <link>https://tangzhihong.com/</link>
+  <description>ClearSky 独立工作室：一人 + AI，做自己需要的工具。</description>
+  <language>zh-CN</language>
+  <lastBuildDate>Sat, 26 Sep 2026 00:00:00 GMT</lastBuildDate>
+  <atom:link href="https://tangzhihong.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>浅谈书法审美</title>
+    <link>https://tangzhihong.com/blog/calligraphy-aesthetics.html</link>
+    <guid isPermaLink="true">https://tangzhihong.com/blog/calligraphy-aesthetics.html</guid>
+    <pubDate>Sat, 26 Sep 2026 00:00:00 GMT</pubDate>
+    <description>书法的审美不是“好看不好看”一句话能说完：从用笔、结体、章法、墨法到气韵，再到楷行草隶篆各自的尺度。</description>
+  </item>
+  <item>
+    <title>不会写代码的人，为什么做出了三个产品</title>
+    <link>https://tangzhihong.com/blog/why-i-build.html</link>
+    <guid isPermaLink="true">https://tangzhihong.com/blog/why-i-build.html</guid>
+    <pubDate>Mon, 20 Jul 2026 00:00:00 GMT</pubDate>
+    <description>一个非计算机专业的人，如何用 AI 做出三个产品——JotBee、VoiceBee 与基金诊断的完整故事。</description>
+  </item>
+</channel>
+</rss>

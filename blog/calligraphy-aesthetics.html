@@ -1,195 +1,105 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>浅谈书法审美 · ClearSky</title>
-    <meta name="description" content="书法的审美不是“好看不好看”一句话能说完：从用笔、结体、章法、墨法到气韵，再到楷行草隶篆各自的尺度。">
-    <link rel="icon" type="image/png" href="../assets/favicon.png">
-    <link rel="apple-touch-icon" href="../assets/favicon.png">
-    <link rel="stylesheet" href="../styles.css">
-    <style>
-        /* ===== Article (reads on top of ../styles.css tokens) ===== */
-        body { background: var(--bg-white) }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'none'; base-uri 'self'; form-action 'none'">
+<title>浅谈书法审美 · ClearSky</title>
+<meta name="description" content="书法的审美不是“好看不好看”一句话能说完：从用笔、结体、章法、墨法到气韵，再到楷行草隶篆各自的尺度。">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="canonical" href="https://tangzhihong.com/blog/calligraphy-aesthetics.html">
+<link rel="alternate" type="application/rss+xml" title="ClearSky" href="/feed.xml">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/serif-900-core.woff2">
+<link rel="stylesheet" href="/css/fonts.css">
+<link rel="stylesheet" href="/css/site.css">
 
-        .post-hero {
-            max-width: 736px; margin: 0 auto;
-            padding: 96px 24px 56px;
-        }
-        .post-hero .headline-hero { font-size: clamp(40px, 6vw, 64px); line-height: 1.1 }
-        .post-lede {
-            font-family: var(--font-display);
-            font-size: clamp(19px, 2vw, 24px);
-            line-height: 1.55; font-weight: 400;
-            color: var(--text-secondary);
-            margin-top: 28px;
-        }
-        .post-meta {
-            margin-top: 32px; padding-top: 20px;
-            border-top: 1px solid var(--border-light);
-            font-family: var(--font-mono); font-size: 13px;
-            color: var(--text-tertiary);
-            display: flex; gap: 16px;
-        }
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"浅谈书法审美","datePublished":"2026-09-26","author":{"@type":"Person","name":"ClearSky"},"url":"https://tangzhihong.com/blog/calligraphy-aesthetics.html"}
+</script>
 
-        .post-body {
-            max-width: 736px; margin: 0 auto;
-            padding: 0 24px 120px;
-            font-size: 18px; line-height: 1.8; letter-spacing: 0;
-            color: var(--text-secondary);
-        }
-        .post-body p { margin: 0 0 22px }
-        .post-body strong { color: var(--text-primary); font-weight: 600 }
-        .post-body h2 {
-            font-family: var(--font-display);
-            font-size: clamp(28px, 3.4vw, 36px);
-            font-weight: 600; line-height: 1.2; letter-spacing: -0.015em;
-            color: var(--text-primary);
-            margin: 96px 0 28px;
-        }
-        .post-body h3 {
-            font-family: var(--font-display);
-            font-size: clamp(22px, 2.4vw, 26px);
-            font-weight: 600; line-height: 1.3; letter-spacing: -0.01em;
-            color: var(--text-primary);
-            margin: 64px 0 20px;
-        }
-        .post-body h2 + h3 { margin-top: 0 }
-        .post-body ul, .post-body ol { margin: 0 0 28px; padding-left: 1.4em }
-        .post-body li { margin-bottom: 12px; padding-left: 4px }
-        .post-body li::marker { color: var(--text-tertiary) }
-        .post-body ol li::marker { font-family: var(--font-mono); font-size: 15px }
-        .post-body hr { display: none }
-
-        /* 五层标准：小标题 + 正文 */
-        .post-body .point strong:first-child {
-            display: block; margin-bottom: 4px;
-            font-family: var(--font-display); font-size: 19px;
-        }
-
-        /* 表格：浅灰圆角卡片 */
-        .table-tile {
-            background: var(--bg-light);
-            border-radius: var(--radius-card);
-            padding: 8px 24px;
-            margin: 8px 0 32px;
-            overflow-x: auto; -webkit-overflow-scrolling: touch;
-        }
-        .table-tile table { border-collapse: collapse; width: 100%; font-size: 15px; line-height: 1.6 }
-        .table-tile th, .table-tile td {
-            padding: 14px 16px 14px 0; text-align: left; vertical-align: top;
-            border-bottom: 1px solid var(--border-light);
-        }
-        .table-tile th {
-            font-family: var(--font-display); font-weight: 600; font-size: 13px;
-            letter-spacing: 0.04em; color: var(--text-tertiary); white-space: nowrap;
-        }
-        .table-tile td { color: var(--text-secondary) }
-        .table-tile td:first-child { color: var(--text-primary); font-weight: 600; white-space: nowrap }
-        .table-tile tr:last-child td { border-bottom: none }
-        .table-tile.wide { margin-left: -24px; margin-right: -24px; border-radius: 0 }
-        .table-tile.wide table { min-width: 760px }
-        @media (min-width: 900px) {
-            .table-tile.wide { margin-left: -120px; margin-right: -120px; border-radius: var(--radius-tile); padding: 16px 32px }
-        }
-
-        /* 结尾「一句话概括各体」 */
-        .post-body .summary { list-style: none; padding: 0; margin: 8px 0 40px; border-top: 1px solid var(--border-light) }
-        .post-body .summary li {
-            margin: 0; padding: 18px 0;
-            border-bottom: 1px solid var(--border-light);
-            font-family: var(--font-display); font-size: 21px; color: var(--text-primary);
-        }
-
-        .post-note { font-size: 14px; color: var(--text-tertiary) }
-
-        /* 注释 */
-        .post-body sup.fn { font-size: 12px; line-height: 0; margin-left: 1px }
-        .post-body sup.fn a { color: var(--link-light); font-family: var(--font-mono); padding: 0 2px }
-        .post-body sup.fn a:hover { text-decoration: underline }
-        .footnotes { margin-top: 64px; padding-top: 8px; border-top: 1px solid var(--border-light) }
-        .post-body .footnotes h2 { font-size: 21px; margin: 32px 0 20px }
-        .footnotes ol { font-size: 15px; line-height: 1.75; color: var(--text-secondary) }
-        .footnotes li { margin-bottom: 14px; scroll-margin-top: 72px; border-radius: 6px; transition: background .3s }
-        .footnotes li:target { background: var(--accent-soft) }
-        .post-body sup.fn a { scroll-margin-top: 72px }
-        .fn-back { color: var(--link-light); margin-left: 4px }
-
-        .post-foot {
-            background: var(--bg-light);
-            padding: 48px 24px;
-        }
-        .post-foot-inner {
-            max-width: 688px; margin: 0 auto;
-            display: flex; gap: 32px; flex-wrap: wrap;
-        }
-
-        @media (max-width: 640px) {
-            .post-hero { padding-top: 64px; padding-bottom: 40px }
-            .post-body { font-size: 17px }
-            .post-body h2 { margin-top: 72px }
-        }
-    </style>
 </head>
 <body>
-    <nav class="nav"><div class="nav-inner">
-        <a href="../index.html" class="nav-logo"><span class="nav-logo-mark"></span>ClearSky</a>
-        <div class="nav-links">
-            <a href="../index.html#products">产品</a>
-            <a href="../index.html#updates">更新</a>
-            <a href="../index.html#about">关于</a>
-            <a href="./">Blog</a>
-        </div>
-    </div></nav>
-
-    <header class="post-hero">
-        <div class="eyebrow">Blog</div>
-        <h1 class="headline-hero">浅谈书法审美</h1>
-        <p class="post-lede">中国书法的审美，不是“好看不好看”一句话能说完，而是一套从笔法、结构、章法到气息的完整标准。不同书体共用底层原则，但侧重点完全不同。</p>
-        <div class="post-meta"><span>2026.09.26</span><span>ClearSky</span></div>
-    </header>
-
-    <article class="post-body">
-<h2>一、各体共通的衡量标准</h2>
+<div class="wrap">
+<nav class="nav" aria-label="主导航">
+  <a href="/" class="brand"><i></i>ClearSky</a>
+  <div class="links">
+    <a href="/#works">作品</a><a href="/changelog/">更新</a><a href="/blog/why-i-build.html">故事</a><a href="/blog/" aria-current="page">文章</a><a href="/#elsewhere">在别处</a>
+  </div>
+</nav>
+</div>
+<main>
+<article class="article">
+  <header>
+    <p class="eyebrow">文章 · 造物笔记</p>
+    <h1><span class="hl">浅谈书法审美</span></h1>
+    <p class="meta">2026.09.26 · 约 7 分钟</p>
+  </header>
+  <div class="art">
+    <p class="lede">中国书法的审美，不是“好看不好看”一句话能说完，而是一套从笔法、结构、章法到气息的完整标准。不同书体共用底层原则，但侧重点完全不同。</p>
+    <h2>一、各体共通的衡量标准</h2>
 <p>无论楷、行、草、隶、篆，评家通常从这五层看：</p>
-<p class="point"><strong>1. 用笔（笔法）</strong>中锋为主、八面出锋；起收交代清楚；提按、转折、疾徐有节奏。赵孟頫说“用笔千古不易”<sup class="fn"><a href="#fn1" id="fnref1">1</a></sup>，指的就是这一层：线质要有骨力、有弹性，不能扁平、漂浮、僵硬。</p>
-<p class="point"><strong>2. 结体（字法）</strong>单字内部的空间分配：主次、疏密、欹正、向背。好字不是“摆正”，而是重心稳而内部有张力。</p>
-<p class="point"><strong>3. 章法（篇法）</strong>字与字、行与行、边款与正文的关系。计白当黑：空白也是结构。一篇字要有呼吸，不能挤成一团，也不能散成一盘沙。</p>
-<p class="point"><strong>4. 墨法</strong>枯湿浓淡、涨墨飞白。墨不是涂黑，是表现速度、力度和情绪的材料。一味浓黑或一味干枯，都偏。</p>
-<p class="point"><strong>5. 气韵 / 神采</strong>最高一层。笔法再精，若没有贯气、没有性情，只是匠活。孙过庭《书谱》所谓“达其情性，形其哀乐”<sup class="fn"><a href="#fn2" id="fnref2">2</a></sup>，王僧虔《笔意赞》讲“神采为上，形质次之”<sup class="fn"><a href="#fn3" id="fnref3">3</a></sup>。</p>
+<p><strong>1. 用笔（笔法）</strong>　中锋为主、八面出锋；起收交代清楚；提按、转折、疾徐有节奏。赵孟頫说“用笔千古不易”<sup class="footnote-ref"><a href="#fn1" id="fnref1">1</a></sup>，指的就是这一层：线质要有骨力、有弹性，不能扁平、漂浮、僵硬。</p>
+<p><strong>2. 结体（字法）</strong>　单字内部的空间分配：主次、疏密、欹正、向背。好字不是“摆正”，而是重心稳而内部有张力。</p>
+<p><strong>3. 章法（篇法）</strong>　字与字、行与行、边款与正文的关系。计白当黑：空白也是结构。一篇字要有呼吸，不能挤成一团，也不能散成一盘沙。</p>
+<p><strong>4. 墨法</strong>　枯湿浓淡、涨墨飞白。墨不是涂黑，是表现速度、力度和情绪的材料。一味浓黑或一味干枯，都偏。</p>
+<p><strong>5. 气韵 / 神采</strong>　最高一层。笔法再精，若没有贯气、没有性情，只是匠活。孙过庭《书谱》所谓“达其情性，形其哀乐”<sup class="footnote-ref"><a href="#fn2" id="fnref2">2</a></sup>，王僧虔《笔意赞》讲“神采为上，形质次之”<sup class="footnote-ref"><a href="#fn3" id="fnref3">3</a></sup>。</p>
 <p>另外还有一组对立统一，几乎所有书论都绕不开：</p>
-<div class="table-tile"><table>
-<thead><tr><th>范畴</th><th>过则病</th><th>不及则病</th></tr></thead>
+<table>
+<thead>
+<tr>
+<th>范畴</th>
+<th>过则病</th>
+<th>不及则病</th>
+</tr>
+</thead>
 <tbody>
-<tr><td>骨与肉</td><td>枯硬如柴</td><td>臃肿无力</td></tr>
-<tr><td>巧与拙</td><td>甜俗、做作</td><td>荒率、粗野</td></tr>
-<tr><td>法与意</td><td>死守成规</td><td>无法无天</td></tr>
-<tr><td>静与动</td><td>板滞</td><td>轻佻</td></tr>
-<tr><td>收与放</td><td>拘谨</td><td>散乱</td></tr>
+<tr>
+<td>骨与肉</td>
+<td>枯硬如柴</td>
+<td>臃肿无力</td>
+</tr>
+<tr>
+<td>巧与拙</td>
+<td>甜俗、做作</td>
+<td>荒率、粗野</td>
+</tr>
+<tr>
+<td>法与意</td>
+<td>死守成规</td>
+<td>无法无天</td>
+</tr>
+<tr>
+<td>静与动</td>
+<td>板滞</td>
+<td>轻佻</td>
+</tr>
+<tr>
+<td>收与放</td>
+<td>拘谨</td>
+<td>散乱</td>
+</tr>
 </tbody>
-</table></div>
-
+</table>
 <h2>二、分书体的审美尺度</h2>
-
 <h3>楷书：法度之极，以“正”见神</h3>
 <p>楷书是审美的“度量衡”。先看能不能立住，再看有没有味道。</p>
 <p><strong>核心标准</strong></p>
 <ul>
 <li><strong>法度完备</strong>：永字八法（侧、勒、努、趯、策、掠、啄、磔）交代清楚，起收、转折可复盘。</li>
-<li><strong>结构严谨</strong>：欧阳询三十六法<sup class="fn"><a href="#fn4" id="fnref4">4</a></sup>一类原则——排叠、避就、顶戴、穿插、向背、偏侧、补空。中宫收紧、四面开张，是唐楷常见的“紧结”美。</li>
-<li><strong>平正中见险绝</strong>：孙过庭说“初学分布，但求平正；既知平正，务追险绝；既能险绝，复归平正”<sup class="fn"><a href="#fn5" id="fnref5">5</a></sup>。一流楷书不是印刷体，是“看起来正、拆开却有斜势”。</li>
+<li><strong>结构严谨</strong>：欧阳询三十六法<sup class="footnote-ref"><a href="#fn4" id="fnref4">4</a></sup>一类原则——排叠、避就、顶戴、穿插、向背、偏侧、补空。中宫收紧、四面开张，是唐楷常见的“紧结”美。</li>
+<li><strong>平正中见险绝</strong>：孙过庭说“初学分布，但求平正；既知平正，务追险绝；既能险绝，复归平正”<sup class="footnote-ref"><a href="#fn5" id="fnref5">5</a></sup>。一流楷书不是印刷体，是“看起来正、拆开却有斜势”。</li>
 <li><strong>静气</strong>：楷如立。要端庄、沉着，不能抖、不能描、不能“做姿态”。</li>
 </ul>
 <p><strong>分派差异（同是楷，标准不同）</strong></p>
 <ul>
-<li><strong>欧体</strong>（欧阳询）：险劲、法度极严，评的是骨力和精确。</li>
-<li><strong>颜体</strong>（颜真卿）：宽博、雄强，评的是朴厚和庙堂气。</li>
-<li><strong>柳体</strong>（柳公权）：骨力外露，评的是清劲，忌“瘦而枯”。</li>
-<li><strong>赵体</strong>（赵孟頫）：圆润流美，评的是姿媚与贯通，忌“软媚无骨”。</li>
+<li><strong>欧体</strong>　（欧阳询）：险劲、法度极严，评的是骨力和精确。</li>
+<li><strong>颜体</strong>　（颜真卿）：宽博、雄强，评的是朴厚和庙堂气。</li>
+<li><strong>柳体</strong>　（柳公权）：骨力外露，评的是清劲，忌“瘦而枯”。</li>
+<li><strong>赵体</strong>　（赵孟頫）：圆润流美，评的是姿媚与贯通，忌“软媚无骨”。</li>
 <li><strong>魏碑</strong>：方峻、刀意、拙朴，评的是金石气，忌故意残破、装苍老。</li>
 </ul>
-<p class="point"><strong>楷书常见病</strong>描字、平拖、结构如算子（字字如算盘珠），“状如算子”即被王羲之《题卫夫人笔阵图后》明确批评<sup class="fn"><a href="#fn6" id="fnref6">6</a></sup>；还有“墨猪”<sup class="fn"><a href="#fn7" id="fnref7">7</a></sup>（肉多骨少）、“枯骨”（有骨无肉）。</p>
-
+<p><strong>楷书常见病</strong>　描字、平拖、结构如算子（字字如算盘珠），“状如算子”即被王羲之《题卫夫人笔阵图后》明确批评<sup class="footnote-ref"><a href="#fn6" id="fnref6">6</a></sup>；还有“墨猪”<sup class="footnote-ref"><a href="#fn7" id="fnref7">7</a></sup>（肉多骨少）、“枯骨”（有骨无肉）。</p>
 <h3>行书：楷之流动，草之收敛</h3>
 <p>行书是日常书写的审美高峰，难在“又认得出、又有节奏”。</p>
 <p><strong>核心标准</strong></p>
@@ -206,13 +116,12 @@
 <li>颜真卿《祭侄文稿》：情感驱动，渴笔、涂改都成章法，评的是真挚与苍茫。</li>
 <li>苏轼、米芾：前者丰腴而韵胜，后者刷字、侧锋取势，评的是个性是否能压住法度。</li>
 </ul>
-<p class="point"><strong>行书常见病</strong>油滑（笔画圆熟无骨）、描连（硬加牵丝）、行气断裂、楷行混杂却无过渡、抖笔装韵。</p>
-
+<p><strong>行书常见病</strong>　油滑（笔画圆熟无骨）、描连（硬加牵丝）、行气断裂、楷行混杂却无过渡、抖笔装韵。</p>
 <h3>草书：以意为先，以使转为骨</h3>
 <p>草书最容易被误解成“写得狂就是草”。真正的草，法度往往比楷更严，只是藏在运动里。</p>
 <p><strong>核心标准</strong></p>
 <ul>
-<li><strong>使转</strong>：孙过庭说“真以点画为形质，使转为情性；草以点画为情性，使转为形质”<sup class="fn"><a href="#fn8" id="fnref8">8</a></sup>。楷靠点画造型，草靠圆转、翻折造型。不会使转，就只是快楷，不是草。</li>
+<li><strong>使转</strong>：孙过庭说“真以点画为形质，使转为情性；草以点画为情性，使转为形质”<sup class="footnote-ref"><a href="#fn8" id="fnref8">8</a></sup>。楷靠点画造型，草靠圆转、翻折造型。不会使转，就只是快楷，不是草。</li>
 <li><strong>符号系统</strong>：草有草法。哪些字可连、哪些部件可省，是约定。杜撰符号，叫“臆造”，不是创造。</li>
 <li><strong>一笔书与呼吸</strong>：张芝、王献之以降，追求气脉不断，但不是真的一笔到底。要有“留”——换气、换锋、换势。</li>
 <li><strong>速度的真实性</strong>：草的飞白、枯笔应是速度与压力的自然结果，不能描出飞白来装动感。</li>
@@ -220,12 +129,11 @@
 </ul>
 <p><strong>小草 / 今草 vs 狂草</strong></p>
 <ul>
-<li><strong>小草、今草</strong>（王羲之《十七帖》、孙过庭《书谱》）：简而有法，评的是精微、贯气、不狂而韵。</li>
-<li><strong>大草、狂草</strong>（张旭、怀素）：评的是气势、空间开合、情绪浓度。怀素《自叙帖》的瘦劲圆转，张旭的肥厚奔放，标准不同，但都要“狂而不乱”。</li>
+<li><strong>小草、今草</strong>　（王羲之《十七帖》、孙过庭《书谱》）：简而有法，评的是精微、贯气、不狂而韵。</li>
+<li><strong>大草、狂草</strong>　（张旭、怀素）：评的是气势、空间开合、情绪浓度。怀素《自叙帖》的瘦劲圆转，张旭的肥厚奔放，标准不同，但都要“狂而不乱”。</li>
 <li><strong>章草</strong>：保留隶意（波磔、横势），字字独立。评的是古质，忌写成今草再硬加雁尾。</li>
 </ul>
-<p class="point"><strong>草书常见病</strong>绕圈、春蚓秋蛇（盘绕而无骨）、任笔为体、聚墨成形、情绪宣泄而无草法、行气如绳（一味缠绕）。</p>
-
+<p><strong>草书常见病</strong>　绕圈、春蚓秋蛇（盘绕而无骨）、任笔为体、聚墨成形、情绪宣泄而无草法、行气如绳（一味缠绕）。</p>
 <h3>隶书：横势与波磔</h3>
 <p><strong>核心标准</strong></p>
 <ul>
@@ -234,40 +142,94 @@
 <li><strong>金石气 vs 庙堂气</strong>：汉碑（如《张迁》《曹全》《礼器》）各有朴拙、秀逸、清刚。清人隶书（金农、邓石如、伊秉绶）又加入书写性。</li>
 <li><strong>忌楷化</strong>：把隶写成“扁楷”，波磔做作，是常见俗病。</li>
 </ul>
-
 <h3>篆书：圆转、中锋、秩序</h3>
 <p><strong>核心标准</strong></p>
 <ul>
 <li><strong>中锋圆笔</strong>：线如玉箸、铁线，要匀而有韧性，不是圆规画的铁丝。</li>
 <li><strong>对称与装饰的分寸</strong>：小篆尚对称、尚秩序；太过图案化则近美术字。</li>
 <li><strong>古意</strong>：大篆、金文评的是铸刻感、拙厚、字法来源是否有据。臆造古文，是硬伤。</li>
-<li><strong>邓石如以降</strong>：魏锡曾评其“书从印入，印从书出”<sup class="fn"><a href="#fn9" id="fnref9">9</a></sup>，线质可以更有书写的起伏，但仍以圆厚为上。</li>
+<li><strong>邓石如以降</strong>：魏锡曾评其“书从印入，印从书出”<sup class="footnote-ref"><a href="#fn9" id="fnref9">9</a></sup>，线质可以更有书写的起伏，但仍以圆厚为上。</li>
 </ul>
-
 <h2>三、一张对照表</h2>
-<div class="table-tile wide"><table>
-<thead><tr><th>维度</th><th>楷书</th><th>行书</th><th>草书</th><th>隶书</th><th>篆书</th></tr></thead>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>楷书</th>
+<th>行书</th>
+<th>草书</th>
+<th>隶书</th>
+<th>篆书</th>
+</tr>
+</thead>
 <tbody>
-<tr><td>体势</td><td>立，纵势为主</td><td>走，纵势中含摆动</td><td>奔，势大于形</td><td>坐，横势</td><td>立或铸，纵势、对称</td></tr>
-<tr><td>速度</td><td>最慢，可复笔</td><td>中速，有加速段</td><td>最快，但有留</td><td>较慢，波磔处顿挫</td><td>稳，少大起大落</td></tr>
-<tr><td>造型关键</td><td>点画完整、结构精确</td><td>映带、欹正、行气</td><td>使转、符号、空间</td><td>波磔、雁尾、扁方</td><td>圆转、均匀、字法</td></tr>
-<tr><td>可读性</td><td>必须清晰</td><td>应可识</td><td>小草可识，狂草可还原</td><td>应可识</td><td>需识篆</td></tr>
-<tr><td>最高赞美</td><td>端庄而有生气</td><td>流美而不滑</td><td>狂而不乱</td><td>古朴而有韵</td><td>浑穆、婉通</td></tr>
-<tr><td>最大忌讳</td><td>板、描、算子</td><td>油、弱、硬连</td><td>乱、绕、无草法</td><td>楷化、雁尾泛滥</td><td>描、软、杜撰字法</td></tr>
-<tr><td>神采来源</td><td>静中之势</td><td>节奏</td><td>气脉与情绪</td><td>拙与波</td><td>古与厚</td></tr>
+<tr>
+<td>体势</td>
+<td>立，纵势为主</td>
+<td>走，纵势中含摆动</td>
+<td>奔，势大于形</td>
+<td>坐，横势</td>
+<td>立或铸，纵势、对称</td>
+</tr>
+<tr>
+<td>速度</td>
+<td>最慢，可复笔</td>
+<td>中速，有加速段</td>
+<td>最快，但有留</td>
+<td>较慢，波磔处顿挫</td>
+<td>稳，少大起大落</td>
+</tr>
+<tr>
+<td>造型关键</td>
+<td>点画完整、结构精确</td>
+<td>映带、欹正、行气</td>
+<td>使转、符号、空间</td>
+<td>波磔、雁尾、扁方</td>
+<td>圆转、均匀、字法</td>
+</tr>
+<tr>
+<td>可读性</td>
+<td>必须清晰</td>
+<td>应可识</td>
+<td>小草可识，狂草可还原</td>
+<td>应可识</td>
+<td>需识篆</td>
+</tr>
+<tr>
+<td>最高赞美</td>
+<td>端庄而有生气</td>
+<td>流美而不滑</td>
+<td>狂而不乱</td>
+<td>古朴而有韵</td>
+<td>浑穆、婉通</td>
+</tr>
+<tr>
+<td>最大忌讳</td>
+<td>板、描、算子</td>
+<td>油、弱、硬连</td>
+<td>乱、绕、无草法</td>
+<td>楷化、雁尾泛滥</td>
+<td>描、软、杜撰字法</td>
+</tr>
+<tr>
+<td>神采来源</td>
+<td>静中之势</td>
+<td>节奏</td>
+<td>气脉与情绪</td>
+<td>拙与波</td>
+<td>古与厚</td>
+</tr>
 </tbody>
-</table></div>
-
+</table>
 <h2>四、品评时真正老到的看法</h2>
 <p>书论里还有几条“跨书体”的高级标准，用来区分能品、妙品、神品：</p>
 <ol>
-<li class="point"><strong>骨力为先</strong>蔡邕《九势》：“下笔用力，肌肤之丽。”<sup class="fn"><a href="#fn10" id="fnref10">10</a></sup>先有骨，才谈姿媚。赵孟頫再漂亮，争议也常在“骨力是否够”。</li>
-<li class="point"><strong>中和</strong>孙过庭推崇王羲之，正在“不激不厉，而风规自远”<sup class="fn"><a href="#fn11" id="fnref11">11</a></sup>。狂可以，但要能收；秀可以，但要能挺。</li>
-<li class="point"><strong>生熟</strong>熟能生巧，巧过则俗。傅山讲“宁拙毋巧，宁丑毋媚”，刘熙载《艺概》说“丑到极处，便是美到极处”<sup class="fn"><a href="#fn12" id="fnref12">12</a></sup>——不是真写丑，是反对甜熟。</li>
-<li class="point"><strong>书卷气 vs 匠气</strong>同样技法，有学养的字有“味”，只练手的字有“油”。苏轼说“诗不求工字不奇，天真烂漫是吾师”<sup class="fn"><a href="#fn13" id="fnref13">13</a></sup>，指向的是这一层。</li>
-<li class="point"><strong>时代与个性</strong>阮元、包世臣、康有为把碑学抬起来，是用“金石气、魄力”补帖学末流的媚弱。所以评魏碑不能用唐楷的光洁去卡，评董其昌不能用颜鲁公的雄强去卡。</li>
+<li><strong>骨力为先</strong>　蔡邕《九势》：“下笔用力，肌肤之丽。”<sup class="footnote-ref"><a href="#fn10" id="fnref10">10</a></sup>先有骨，才谈姿媚。赵孟頫再漂亮，争议也常在“骨力是否够”。</li>
+<li><strong>中和</strong>　孙过庭推崇王羲之，正在“不激不厉，而风规自远”<sup class="footnote-ref"><a href="#fn11" id="fnref11">11</a></sup>。狂可以，但要能收；秀可以，但要能挺。</li>
+<li><strong>生熟</strong>　熟能生巧，巧过则俗。傅山讲“宁拙毋巧，宁丑毋媚”，刘熙载《艺概》说“丑到极处，便是美到极处”<sup class="footnote-ref"><a href="#fn12" id="fnref12">12</a></sup>——不是真写丑，是反对甜熟。</li>
+<li><strong>书卷气 vs 匠气</strong>　同样技法，有学养的字有“味”，只练手的字有“油”。苏轼说“诗不求工字不奇，天真烂漫是吾师”<sup class="footnote-ref"><a href="#fn13" id="fnref13">13</a></sup>，指向的是这一层。</li>
+<li><strong>时代与个性</strong>　阮元、包世臣、康有为把碑学抬起来，是用“金石气、魄力”补帖学末流的媚弱。所以评魏碑不能用唐楷的光洁去卡，评董其昌不能用颜鲁公的雄强去卡。</li>
 </ol>
-
 <h2>五、实用：你若要自己看一幅字</h2>
 <p>可以按这个顺序，不容易被“热闹”骗：</p>
 <ol>
@@ -279,38 +241,65 @@
 <li><strong>最后才看个性</strong>：没有前五层，个性只是习气。</li>
 </ol>
 <p>一句话概括各体：</p>
-<ul class="summary">
-<li><strong>楷书</strong>——在规矩里见精神</li>
-<li><strong>行书</strong>——在流动里见法度</li>
-<li><strong>草书</strong>——在放纵里见控制</li>
-<li><strong>隶书</strong>——在波磔里见古质</li>
-<li><strong>篆书</strong>——在圆转里见秩序</li>
+<ul>
+<li><strong>楷书</strong>　——在规矩里见精神</li>
+<li><strong>行书</strong>　——在流动里见法度</li>
+<li><strong>草书</strong>　——在放纵里见控制</li>
+<li><strong>隶书</strong>　——在波磔里见古质</li>
+<li><strong>篆书</strong>　——在圆转里见秩序</li>
 </ul>
-<p class="post-note">以上内容来自AI 输出，仅供参考。</p>
-
-<section class="footnotes">
-<h2>注释</h2>
-<ol>
-<li id="fn1">赵孟頫《兰亭十三跋》：“书法以用笔为上，而结字亦须用工；盖结字因时相传，用笔千古不易。” <a href="#fnref1" class="fn-back" aria-label="返回正文">↩</a></li>
-<li id="fn2">孙过庭《书谱》：“故可达其情性，形其哀乐，验燥湿之殊节，千古依然。” <a href="#fnref2" class="fn-back" aria-label="返回正文">↩</a></li>
-<li id="fn3">南齐王僧虔《笔意赞》：“书之妙道，神采为上，形质次之，兼之者方可绍于古人。”（“神采”一作“神彩”）原稿误作项穆《书法雅言》，已订正。 <a href="#fnref3" class="fn-back" aria-label="返回正文">↩</a></li>
-<li id="fn4">《三十六法》旧附欧阳询名下。清《佩文斋书画谱》按语指出篇中有“高宗书法”“东坡先生”等语，“必非唐人所撰”，一般视为宋以后人托名。 <a href="#fnref4" class="fn-back" aria-label="返回正文">↩</a></li>
-<li id="fn5">孙过庭《书谱》：“至如初学分布，但求平正；既知平正，务追险绝；既能险绝，复归平正。” <a href="#fnref5" class="fn-back" aria-label="返回正文">↩</a></li>
-<li id="fn6">《题卫夫人笔阵图后》：“若平直相似，状如算子，上下方整，前后平直，便不是书，但得其点画耳。”此文旧题王羲之作，一般认为系后人托名。 <a href="#fnref6" class="fn-back" aria-label="返回正文">↩</a></li>
-<li id="fn7">传卫夫人《笔阵图》：“多肉微骨者谓之墨猪。”《笔阵图》作者亦有争议。 <a href="#fnref7" class="fn-back" aria-label="返回正文">↩</a></li>
-<li id="fn8">孙过庭《书谱》：“真以点画为形质，使转为情性；草以点画为情性，使转为形质。草乖使转，不能成字。” <a href="#fnref8" class="fn-back" aria-label="返回正文">↩</a></li>
-<li id="fn9">清魏锡曾跋《吴让之印谱》：“完白书从印入，印从书出。”（完白即邓石如）原稿作邓石如自述，已订正。此条据转引文献，未核原书。 <a href="#fnref9" class="fn-back" aria-label="返回正文">↩</a></li>
-<li id="fn10">旧题东汉蔡邕《九势》：“藏头护尾，力在字中，下笔用力，肌肤之丽。”此文最早见于南宋陈思《书苑菁华》，今人多认为系后人伪托。 <a href="#fnref10" class="fn-back" aria-label="返回正文">↩</a></li>
-<li id="fn11">孙过庭《书谱》论王羲之：“当缘思虑通审，志气和平，不激不厉，而风规自远。” <a href="#fnref11" class="fn-back" aria-label="返回正文">↩</a></li>
-<li id="fn12">傅山《作字示儿孙》：“宁拙毋巧，宁丑毋媚，宁支离毋轻滑，宁真率毋安排。”刘熙载《艺概·书概》：“怪石以丑为美，丑到极处，便是美到极处。”原稿将“宁拙毋巧”归于刘熙载，并引“丑中见妍”（《艺概》中未见），已订正。 <a href="#fnref12" class="fn-back" aria-label="返回正文">↩</a></li>
-<li id="fn13">此句未见于苏轼本集，出自明代董其昌《画禅室随笔》的转述：“‘诗不求工字不奇，天真烂漫是吾师。’东坡先生语也。” <a href="#fnref13" class="fn-back" aria-label="返回正文">↩</a></li>
+<p>以上内容来自AI 输出，仅供参考。</p>
+<section class="notes footnotes" role="doc-endnotes"><p class="notes-title">注释</p>
+<ol class="notes-list">
+<li id="fn1" class="footnote-item"><p>赵孟頫《兰亭十三跋》：“书法以用笔为上，而结字亦须用工；盖结字因时相传，用笔千古不易。” <a href="#fnref1" class="notes-back" aria-label="回到正文">回正文</a></p>
+</li>
+<li id="fn2" class="footnote-item"><p>孙过庭《书谱》：“故可达其情性，形其哀乐，验燥湿之殊节，千古依然。” <a href="#fnref2" class="notes-back" aria-label="回到正文">回正文</a></p>
+</li>
+<li id="fn3" class="footnote-item"><p>南齐王僧虔《笔意赞》：“书之妙道，神采为上，形质次之，兼之者方可绍于古人。”（“神采”一作“神彩”）原稿误作项穆《书法雅言》，已订正。 <a href="#fnref3" class="notes-back" aria-label="回到正文">回正文</a></p>
+</li>
+<li id="fn4" class="footnote-item"><p>《三十六法》旧附欧阳询名下。清《佩文斋书画谱》按语指出篇中有“高宗书法”“东坡先生”等语，“必非唐人所撰”，一般视为宋以后人托名。 <a href="#fnref4" class="notes-back" aria-label="回到正文">回正文</a></p>
+</li>
+<li id="fn5" class="footnote-item"><p>孙过庭《书谱》：“至如初学分布，但求平正；既知平正，务追险绝；既能险绝，复归平正。” <a href="#fnref5" class="notes-back" aria-label="回到正文">回正文</a></p>
+</li>
+<li id="fn6" class="footnote-item"><p>《题卫夫人笔阵图后》：“若平直相似，状如算子，上下方整，前后平直，便不是书，但得其点画耳。”此文旧题王羲之作，一般认为系后人托名。 <a href="#fnref6" class="notes-back" aria-label="回到正文">回正文</a></p>
+</li>
+<li id="fn7" class="footnote-item"><p>传卫夫人《笔阵图》：“多肉微骨者谓之墨猪。”《笔阵图》作者亦有争议。 <a href="#fnref7" class="notes-back" aria-label="回到正文">回正文</a></p>
+</li>
+<li id="fn8" class="footnote-item"><p>孙过庭《书谱》：“真以点画为形质，使转为情性；草以点画为情性，使转为形质。草乖使转，不能成字。” <a href="#fnref8" class="notes-back" aria-label="回到正文">回正文</a></p>
+</li>
+<li id="fn9" class="footnote-item"><p>清魏锡曾跋《吴让之印谱》：“完白书从印入，印从书出。”（完白即邓石如）原稿作邓石如自述，已订正。此条据转引文献，未核原书。 <a href="#fnref9" class="notes-back" aria-label="回到正文">回正文</a></p>
+</li>
+<li id="fn10" class="footnote-item"><p>旧题东汉蔡邕《九势》：“藏头护尾，力在字中，下笔用力，肌肤之丽。”此文最早见于南宋陈思《书苑菁华》，今人多认为系后人伪托。 <a href="#fnref10" class="notes-back" aria-label="回到正文">回正文</a></p>
+</li>
+<li id="fn11" class="footnote-item"><p>孙过庭《书谱》论王羲之：“当缘思虑通审，志气和平，不激不厉，而风规自远。” <a href="#fnref11" class="notes-back" aria-label="回到正文">回正文</a></p>
+</li>
+<li id="fn12" class="footnote-item"><p>傅山《作字示儿孙》：“宁拙毋巧，宁丑毋媚，宁支离毋轻滑，宁真率毋安排。”刘熙载《艺概·书概》：“怪石以丑为美，丑到极处，便是美到极处。”原稿将“宁拙毋巧”归于刘熙载，并引“丑中见妍”（《艺概》中未见），已订正。 <a href="#fnref12" class="notes-back" aria-label="回到正文">回正文</a></p>
+</li>
+<li id="fn13" class="footnote-item"><p>此句未见于苏轼本集，出自明代董其昌《画禅室随笔》的转述：“‘诗不求工字不奇，天真烂漫是吾师。’东坡先生语也。” <a href="#fnref13" class="notes-back" aria-label="回到正文">回正文</a></p>
+</li>
 </ol>
 </section>
-    </article>
 
-    <footer class="post-foot"><div class="post-foot-inner">
-        <a href="./" class="link-arrow">← 全部文章</a>
-        <a href="../index.html" class="link-arrow">回到主页</a>
-    </div></footer>
+  </div>
+  
+  
+  
+  <footer>
+    <a href="/blog/" class="inline is-muted">全部文章</a>
+    
+    
+  </footer>
+  
+</article>
+
+</main>
+
+<footer class="site-foot">
+  <div class="in">
+    <span class="l"><span>ClearSky · 唐志宏 · 2026</span><span>本站无统计、无 Cookie、无第三方脚本。</span></span>
+    <span class="r"><a href="mailto:hi@tangzhihong.com" class="inline is-muted">Email</a><a href="/privacy.html" class="inline is-muted">隐私政策</a><a href="/feed.xml" class="inline is-muted">RSS</a></span>
+  </div>
+</footer>
+
 </body>
 </html>

@@ -1,0 +1,38 @@
+---
+layout: base.njk
+title: 更新日志
+description: ClearSky 各产品的全部更新记录，按产品分组，日期倒序。
+permalink: /changelog/
+nav: updates
+---
+<div class="page">
+  <div class="page-head">
+    <h1 class="h1-page"><span class="hl">更新日志</span></h1>
+    <p>每一次更新都来自真实使用中的痒点。</p>
+    <nav class="chips" aria-label="按产品跳转">
+      {%- for p in products %}{% set has = false %}{% for e in collections.changelogDesc %}{% if e.data.product == p.slug %}{% set has = true %}{% endif %}{% endfor %}
+      {%- if has %}<a href="#{{ p.slug }}" class="inline">{{ p.name }}</a>{% endif %}
+      {%- endfor %}
+    </nav>
+  </div>
+  {%- for p in products %}
+  {%- set items = [] %}
+  {%- for e in collections.changelogDesc %}{% if e.data.product == p.slug %}{% set items = (items.push(e), items) %}{% endif %}{% endfor %}
+  {%- if items.length %}
+  <section id="{{ p.slug }}" class="group">
+    <h2 class="h2">{{ p.name }}</h2>
+    <div>
+      {%- for e in items %}
+      <div class="entry">
+        <time class="date" datetime="{{ e.date | isoDate }}">{{ e.date | dotDate }}</time>
+        <div>
+          <h3>{{ p.name }} {{ e.data.version }}</h3>
+          {{ e.templateContent | safe }}
+        </div>
+      </div>
+      {%- endfor %}
+    </div>
+  </section>
+  {%- endif %}
+  {%- endfor %}
+</div>

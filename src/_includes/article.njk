@@ -1,0 +1,23 @@
+---
+layout: base.njk
+---
+<article class="article">
+  <header>
+    <p class="eyebrow">{{ eyebrow or "文章 · 造物笔记" }}</p>
+    <h1>{{ title | h1html | safe }}</h1>
+    {% if date %}<p class="meta">{{ date | dotDate }} · 约 {{ content | readMinutes }} 分钟</p>{% endif %}
+  </header>
+  <div class="art">
+    {% if lede %}<p class="lede">{{ lede }}</p>{% endif %}
+    {{ content | safe }}
+  </div>
+  {% if tags and "post" in tags %}
+  {% set idx = 0 %}
+  {% for p in collections.posts %}{% if p.url == page.url %}{% set idx = loop.index0 %}{% endif %}{% endfor %}
+  <footer>
+    <a href="/blog/" class="inline is-muted">全部文章</a>
+    {% set nxt = collections.posts[idx + 1] %}
+    {% if nxt %}<span>下一篇：<a href="{{ nxt.url }}" class="inline">{{ nxt.data.title }}</a></span>{% endif %}
+  </footer>
+  {% endif %}
+</article>

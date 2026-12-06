@@ -1,0 +1,21 @@
+---
+layout: base.njk
+title: 文章
+description: 一个非程序员的造物笔记。不定期更新。
+permalink: /blog/
+nav: writing
+---
+<div class="page">
+  <div class="page-head">
+    <h1 class="h1-page"><span class="hl">文章</span></h1>
+    <p>一个非程序员的造物笔记。不定期更新。<a href="/feed.xml" class="inline">RSS 订阅</a></p>
+  </div>
+  <div>
+    {%- for p in collections.posts | reverse %}
+    <a href="{{ p.url }}" class="row dated">
+      <time class="date" datetime="{{ p.date | isoDate }}">{{ p.date | dotDate }}</time>
+      <span class="d"><span class="t">{{ p.data.title }}</span><span class="desc">{{ p.data.description }}</span></span>
+    </a>
+    {%- endfor %}
+  </div>
+</div>

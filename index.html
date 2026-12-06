@@ -1,50 +1,171 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ClearSky — 不会写代码，但知道自己要什么</title>
-    <meta name="description" content="ClearSky 独立工作室：一人 + AI，做自己需要的工具。ClearSky 双语翻译 Chrome 插件、JotBee 日记、VoiceBee 语音输入法、基金诊断、MD 编辑器。">
-    <link rel="canonical" href="https://tangzhihong.com/">
-    <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"Organization","name":"ClearSky","url":"https://tangzhihong.com/","description":"ClearSky 独立工作室：一个人加 AI，做自己需要的工具。","logo":"https://tangzhihong.com/assets/favicon.png"}
-    </script>
-    <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"ItemList","name":"ClearSky 的作品","itemListElement":[
-    {"@type":"ListItem","position":1,"item":{"@type":"SoftwareApplication","name":"JotBee","applicationCategory":"LifestyleApplication","operatingSystem":"iOS 17.0+, macOS 14.0+","url":"https://jotbee.app/","downloadUrl":"https://apps.apple.com/app/id6761894417","description":"只属于你自己的日记 App：不用注册账号，没有广告和追踪，日记只经过你自己的 iCloud 同步，开发者看不到；可随时导出 Markdown。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"}}},
-    {"@type":"ListItem","position":2,"item":{"@type":"SoftwareApplication","name":"ClearSky 双语翻译","applicationCategory":"BrowserApplication","operatingSystem":"Chrome","url":"https://tangzhihong.com/translate/","description":"Chrome 插件：网页双语对照或只看译文，YouTube 字幕自动变成中英双语。"}},
-    {"@type":"ListItem","position":3,"item":{"@type":"WebApplication","name":"MD 编辑器","applicationCategory":"UtilitiesApplication","url":"https://md.tangzhihong.com/","description":"微信公众号 Markdown 排版编辑器，一键复制到公众号、知乎、掘金。"}},
-    {"@type":"ListItem","position":4,"item":{"@type":"SoftwareApplication","name":"VoiceBee","applicationCategory":"UtilitiesApplication","operatingSystem":"macOS","url":"https://voicebee.tangzhihong.com/","description":"macOS 语音输入法：按住说话，松开输入。"}}
-    ]}
-    </script>
-    <link rel="icon" type="image/png" href="assets/favicon.png">
-    <link rel="apple-touch-icon" href="assets/favicon.png">
-    <link rel="stylesheet" href="styles.css">
-    <script crossorigin src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"></script>
-    <script crossorigin src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'none'; base-uri 'self'; form-action 'none'">
+<title>ClearSky · 一个人的工作室</title>
+<meta name="description" content="ClearSky 独立工作室：一人 + AI，做自己需要的工具。">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="canonical" href="https://tangzhihong.com/">
+<link rel="alternate" type="application/rss+xml" title="ClearSky" href="/feed.xml">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/serif-900-core.woff2">
+<link rel="stylesheet" href="/css/fonts.css">
+<link rel="stylesheet" href="/css/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"ClearSky","url":"https://tangzhihong.com/","description":"ClearSky 独立工作室：一个人加 AI，做自己需要的工具。","logo":"https://tangzhihong.com/assets/favicon.png"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ItemList","name":"ClearSky 的作品","itemListElement":[
+{"@type":"ListItem","position":1,"item":{"@type":"SoftwareApplication","name":"JotBee","applicationCategory":"LifestyleApplication","operatingSystem":"iOS 17.0+, macOS 14.0+","url":"https://jotbee.app/","downloadUrl":"https://apps.apple.com/app/id6761894417","description":"只属于你自己的日记 App：不用注册账号，没有广告和追踪，日记只经过你自己的 iCloud 同步，开发者看不到；可随时导出 Markdown。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"}}},
+{"@type":"ListItem","position":2,"item":{"@type":"SoftwareApplication","name":"ClearSky 双语翻译","applicationCategory":"BrowserApplication","operatingSystem":"Chrome","url":"https://tangzhihong.com/translate/","description":"Chrome 插件：网页双语对照或只看译文，YouTube 字幕自动变成中英双语。"}},
+{"@type":"ListItem","position":3,"item":{"@type":"WebApplication","name":"MD 编辑器","applicationCategory":"UtilitiesApplication","url":"https://md.tangzhihong.com/","description":"微信公众号 Markdown 排版编辑器，一键复制到公众号、知乎、掘金。"}},
+{"@type":"ListItem","position":4,"item":{"@type":"SoftwareApplication","name":"VoiceBee","applicationCategory":"UtilitiesApplication","operatingSystem":"macOS","url":"https://voicebee.tangzhihong.com/","description":"macOS 语音输入法：按住说话，松开输入。"}},
+{"@type":"ListItem","position":5,"item":{"@type":"WebApplication","name":"基金诊断","applicationCategory":"FinanceApplication","url":"https://fund.jotbee.app","description":"规则化基金体检工具：单基金多维打分、组合重合度、历史回测与市场温度。不构成投资建议。"}}
+]}
+</script>
+
+
 </head>
 <body>
-    <a href="#main" class="skip-nav">跳到主要内容</a>
-    <div id="root">
-        <!-- 给搜索引擎和 AI 读取的静态摘要；页面脚本运行后会被替换。 -->
-        <main id="main" style="max-width:720px;margin:48px auto;padding:0 24px;line-height:1.7">
-            <h1>ClearSky：不会写代码，但知道自己要什么</h1>
-            <p>ClearSky 是一个人加 AI 的独立工作室，做自己需要的工具，已上架 App Store。</p>
-            <h2>作品</h2>
-            <ul>
-                <li><a href="https://jotbee.app/">JotBee</a>：iPhone 和 Mac 上只属于你自己的日记 App。不用注册账号，没有广告和追踪，日记只经过你自己的 iCloud 同步，开发者看不到；随时能导出成 Markdown。</li>
-                <li><a href="translate/">ClearSky 双语翻译</a>：Chrome 插件，网页双语对照或只看译文，YouTube 字幕自动变成中英双语。</li>
-                <li><a href="https://md.tangzhihong.com/">MD 编辑器</a>：微信公众号 Markdown 排版编辑器。</li>
-                <li><a href="https://voicebee.tangzhihong.com/">VoiceBee</a>：macOS 语音输入法，按住说话，松开输入（敬请期待）。</li>
-            </ul>
-            <h2>文章</h2>
-            <ul>
-                <li><a href="blog/why-i-build.html">不会写代码的人，为什么做出了三个产品</a></li>
-                <li><a href="blog/calligraphy-aesthetics.html">浅谈书法审美</a></li>
-            </ul>
-        </main>
+<div class="wrap">
+<nav class="nav" aria-label="主导航">
+  <a href="/" class="brand"><i></i>ClearSky</a>
+  <div class="links">
+    <a href="/#works">作品</a><a href="/changelog/">更新</a><a href="/blog/why-i-build.html">故事</a><a href="/blog/">文章</a><a href="/#elsewhere">在别处</a>
+  </div>
+</nav>
+</div>
+<main>
+<header id="top" class="hero">
+  <h1>不会写代码，<br><span class="hl">但知道自己要什么</span></h1>
+  <p class="lead">ClearSky 是一个人的工作室。我用 AI 做自己需要的工具——日记、语音输入、双语翻译、公众号排版。没有广告，不收集数据，大多数免费。</p>
+  <p class="sub">五个工具在线 · 持续更新 · <a href="/blog/why-i-build.html" class="inline">为什么做这些</a></p>
+</header>
+
+<section id="works" class="section stack">
+  <h2 class="h2">作品</h2>
+  <div>
+    <a href="/translate/" class="row">
+      <span class="t">ClearSky 双语翻译</span>
+      <span class="d"><span>外文网页、外文视频，一个插件读懂。</span><span class="small">Chrome 插件 · 已上架 · v1.0.5</span></span>
+    </a>
+    <a href="https://jotbee.app" class="row">
+      <span class="t">JotBee</span>
+      <span class="d"><span>随手记录，酿造生活。即开即写的日记本，数据留在你的 iCloud。</span><span class="small">iOS · macOS · v1.4.1 · 早期用户 Plus 永久免费</span></span>
+    </a>
+    <a href="https://voicebee.tangzhihong.com/" class="row">
+      <span class="t">VoiceBee</span>
+      <span class="d"><span>按住说话，松开输入。macOS 语音输入法，识别在本机完成。</span><span class="small">macOS · 敬请期待</span></span>
+    </a>
+    <a href="https://md.tangzhihong.com/" class="row">
+      <span class="t">MD 编辑器</span>
+      <span class="d"><span>Markdown 进，公众号出。</span><span class="small">Web · 云同步</span></span>
+    </a>
+    <a href="https://fund.jotbee.app" class="row">
+      <span class="t">基金诊断</span>
+      <span class="d"><span>换 / 观察 / 留，给到能行动的结论。不构成投资建议。</span><span class="small">Web · 授权内测 · v2.0</span></span>
+    </a>
+  </div>
+</section>
+
+<section id="updates" class="band">
+  <div class="cols">
+    <div class="col-head">
+      <h2 class="h2">最近更新</h2>
+      <p>每一次更新都来自真实使用中的痒点。</p>
+      <a href="/changelog/" class="inline">全部更新日志</a>
     </div>
-    <script src="tweaks-panel.js" defer></script>
-    <script src="app.js" defer></script>
+    <div class="feed">
+      <div class="item">
+        <time datetime="2026-12-04">2026.12.04</time>
+        <p><strong>JotBee 1.5.0（审核中）</strong>　四种照片排版：经典、竖列、拍立得、杂志，同一篇日记换一种排法。　另有 4 项。</p>
+      </div>
+      <div class="item">
+        <time datetime="2026-11-02">2026.11.02</time>
+        <p><strong>JotBee 1.4.1</strong>　9 种界面语言，在设置里随时切换，选完立即生效。　另有 3 项。</p>
+      </div>
+      <div class="item">
+        <time datetime="2026-10-26">2026.10.26</time>
+        <p><strong>JotBee 1.4.0</strong>　录音：日记里可以录一段或几段语音，iPhone 和 Mac 都能录、能听，随 iCloud 同步。　另有 3 项。</p>
+      </div>
+      <div class="item">
+        <time datetime="2026-10-19">2026.10.19</time>
+        <p><strong>JotBee 1.3.0</strong>　全文搜索：正文和标签都能搜。　另有 3 项。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="story" class="story cols">
+  <h2 class="h2">故事</h2>
+  <div class="body">
+    <p>我是一名普通的保险公司员工，不是程序员。2023 年学 Python 没坚持下来；2026 年我做出了五个产品，两个上了 App Store。</p>
+    <p>用了很久的日记 App 不再维护，卡顿到打不开——自己造了一个。跟 AI 对话全靠打字，效率太低，现有语音输入法又不信任——又造了一个。</p>
+    <p>我给自己的定位从来不是程序员，而是产品经理。AI 是我的搭档。产品会被更好的产品替代，但故事不会。</p>
+    <p class="more"><a href="/blog/why-i-build.html" class="inline">读完整的故事：不会写代码的人，为什么做出了三个产品</a></p>
+  </div>
+</section>
+
+<section id="writing" class="section cols">
+  <div class="col-head">
+    <h2 class="h2">文章</h2>
+    <p>一个非程序员的造物笔记。不定期更新。</p>
+  </div>
+  <div>
+    <a href="/blog/calligraphy-aesthetics.html" class="row dated">
+      <time class="date" datetime="2026-09-26">2026.09.26</time>
+      <span class="t">浅谈书法审美</span>
+    </a>
+    <a href="/blog/why-i-build.html" class="row dated">
+      <time class="date" datetime="2026-07-20">2026.07.20</time>
+      <span class="t">不会写代码的人，为什么做出了三个产品</span>
+    </a>
+  </div>
+</section>
+
+<section id="elsewhere" class="section stack" style="padding-bottom:64px">
+  <div class="elsewhere-head">
+    <h2 class="h2">在别处</h2>
+    <span>公众号和小红书，扫码或搜名字都能找到。</span>
+  </div>
+  <div class="three">
+    <div class="qr">
+      <img src="/assets/qr-tang.png" alt="唐志宏 公众号二维码" width="120" height="120">
+      <div class="txt">
+        <span class="name">唐志宏</span>
+        <span class="what">保险行业观察。用公开数据把这个行业讲清楚。</span>
+        <span class="small">微信公众号 · 扫码关注</span>
+      </div>
+    </div>
+    <div class="qr">
+      <img src="/assets/qr-xingchen.png" alt="通往星辰大海 公众号二维码" width="120" height="120">
+      <div class="txt">
+        <span class="name">通往星辰大海</span>
+        <span class="what">我的开发日志。用 AI 做产品的真实过程，踩过的坑也写。</span>
+        <span class="small">微信公众号 · 扫码关注</span>
+      </div>
+    </div>
+    <div class="qr">
+      <img src="/assets/qr-xhs.png" alt="ClearSky 开发日志 小红书二维码" width="120" height="120">
+      <div class="txt">
+        <span class="name">ClearSky 开发日志</span>
+        <span class="what">图文和短视频版的开发日志。</span>
+        <span class="small">小红书 · 号 5941564711</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="in">
+    <span class="l"><span>ClearSky · 唐志宏 · 2026</span><span>本站无统计、无 Cookie、无第三方脚本。</span></span>
+    <span class="r"><a href="mailto:hi@tangzhihong.com" class="inline is-muted">Email</a><a href="/privacy.html" class="inline is-muted">隐私政策</a><a href="/feed.xml" class="inline is-muted">RSS</a></span>
+  </div>
+</footer>
+
 </body>
 </html>

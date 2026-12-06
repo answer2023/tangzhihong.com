@@ -1,0 +1,128 @@
+---
+layout: base.njk
+title: ClearSky 双语翻译 · Chrome 插件
+description: ClearSky 双语翻译：网页双语对照 / 仅显示译文一键切换，YouTube 双语字幕。支持 DeepSeek、通义千问、OpenAI 等大模型，也可零配置免费使用。
+permalink: /translate/
+nav: works
+---
+<header class="tr-hero">
+  <img src="/translate/icon.png" alt="ClearSky 双语翻译图标" width="96" height="96">
+  <p class="eyebrow">Chrome 插件 · 免费</p>
+  <h1>外文网页、外文视频，<br><span class="hl">一个插件读懂。</span></h1>
+  <p class="lead">网页双语对照，或者整页只看中文；YouTube 字幕自动变成中英双语。可以接自己的大模型，也可以什么都不配、装上就用。</p>
+  <div class="tr-actions">
+    <a class="btn" href="https://chromewebstore.google.com/detail/clearsky-%E5%8F%8C%E8%AF%AD%E7%BF%BB%E8%AF%91/bjnbblghllghaompfkdjhcbelminjpkn" target="_blank" rel="noopener">在 Chrome 应用商店安装</a>
+    <a class="inline" href="https://answer2023.github.io/clearsky-translate/privacy.html">隐私政策</a>
+  </div>
+  <p class="small num">v1.0.5 · 2026.10 · Manifest V3</p>
+</header>
+
+<section class="band">
+  <div class="tr-feature">
+    <div class="tr-copy">
+      <p class="eyebrow">网页翻译</p>
+      <h2>原文在上，译文在下。</h2>
+      <p>读研报、看外媒、查资料时，最怕来回切换。双语对照把译文放在每一段原文下面，一眼对照，不丢上下文。</p>
+      <ul>
+          <li>标题、段落、列表、引用逐段翻译，导航栏逐项翻</li>
+          <li>只翻你看得到的部分，长页面不卡；后加载的内容自动跟上</li>
+          <li>代码块、输入框、本来就是中文的段落自动跳过</li>
+      </ul>
+    </div>
+    <div class="tr-shot"><img src="/translate/article-bilingual.png" alt="网页双语对照效果" width="1280" height="800" loading="lazy"></div>
+  </div>
+</section>
+
+<section>
+  <div class="tr-feature flip">
+    <div class="tr-copy">
+      <p class="eyebrow">仅显示译文</p>
+      <h2>一键切换，整页变中文。</h2>
+      <p>不想看原文时，切到「仅显示译文」：页面排版保持原样，链接照常能点，浏览器标签页标题也一并翻译。</p>
+      <ul>
+          <li>双语 ⇄ 仅译文随时切换，不重复请求，不多花一分钱</li>
+          <li>快捷键 <code>⌥ A</code>、右键菜单、工具栏图标都能触发</li>
+          <li>常看的网站可设为「总是翻译」，打开即译</li>
+      </ul>
+    </div>
+    <div class="tr-shot"><img src="/translate/article-replace.png" alt="仅显示译文效果" width="1280" height="800" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="tr-feature">
+    <div class="tr-copy">
+      <p class="eyebrow">视频双语字幕</p>
+      <h2>打开字幕，就是双语。</h2>
+      <p>在 YouTube 打开视频，插件自动开启字幕并换成中英双语：原文在上，黄色译文在下。直播也能用。</p>
+      <ul>
+          <li>自动生成的字幕先按句断开再翻，不再一个词一个词地跳</li>
+          <li>优先翻译当前播放位置，拖动进度条也能马上跟上</li>
+          <li>直播边播边翻：实时读取直播字幕，一句话说完就出译文</li>
+          <li>原文、译文字号分开调；全屏时字幕不突然变大</li>
+          <li>视频本身没有字幕时会提示你，不用干等</li>
+      </ul>
+    </div>
+    <div class="tr-shot"><img src="/translate/video.png" alt="视频双语字幕效果" width="1280" height="800" loading="lazy"></div>
+  </div>
+</section>
+
+<section>
+  <div class="tr-feature flip">
+    <div class="tr-copy">
+      <p class="eyebrow">翻译引擎</p>
+      <h2>用你自己的大模型。</h2>
+      <p>零配置就能用：微软、谷歌两个免费翻译引擎互为备份，国内通常不用代理。填上 API Key 后交给大模型：栏目名会意译，专有名词带书名号，术语更准。</p>
+      <ul>
+          <li>预设 DeepSeek、通义千问、Kimi、智谱 GLM、OpenAI、OpenRouter</li>
+          <li>任何 OpenAI 兼容接口都能接</li>
+          <li>智能模式：大模型出错自动退回免费翻译，免费翻译也会自动换引擎，不会卡在半路</li>
+      </ul>
+    </div>
+    <div class="tr-shot"><img src="/translate/options.png" alt="设置页：选择翻译引擎" width="1280" height="800" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="tr-cards">
+    <p class="eyebrow">隐私</p>
+    <h2 class="h2">不常驻，不收集，不上传。</h2>
+    <div class="tr-grid">
+      <div class="tr-card"><span class="n">01</span><h3>按需访问网页</h3><p>插件平时不读取任何网页。只有你点图标、按快捷键或用右键菜单时，才临时访问当前这一个标签页。</p></div>
+      <div class="tr-card"><span class="n">02</span><h3>没有自己的服务器</h3><p>要翻译的文字只发给你选的翻译服务。不收集浏览记录，没有广告，没有统计代码。</p></div>
+      <div class="tr-card"><span class="n">03</span><h3>Key 只在你的电脑上</h3><p>API Key 保存在本机浏览器的 <code>storage.local</code> 里，不同步、不上传，只在调用你选的服务商时使用。</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="tr-cards">
+    <p class="eyebrow">怎么用</p>
+    <h2 class="h2">三步上手。</h2>
+    <div class="tr-grid">
+      <div class="tr-card"><span class="n">STEP 1</span><h3>安装插件</h3><p>上架后从 Chrome 应用商店一键安装。点工具栏的拼图图标，把 ClearSky 固定出来。</p></div>
+      <div class="tr-card"><span class="n">STEP 2</span><h3>翻译网页</h3><p>点插件图标 →「翻译此页面」，或者按 <code>⌥ A</code>。再按一次恢复原文。</p></div>
+      <div class="tr-card"><span class="n">STEP 3</span><h3>看视频</h3><p>打开任意 YouTube 视频，双语字幕会自动出现。想要更好的译文，在设置页填上大模型 Key。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="tr-log">
+    <p class="eyebrow">版本记录</p>
+    <h2 class="h2" style="margin:8px 0 28px">一直在迭代。</h2>
+    <div>
+    {%- for e in collections.translateLog %}
+    <div class="entry">
+      <time class="date" datetime="{{ e.date | isoDate }}">{{ e.date | dotDate }}</time>
+      <div><h3>ClearSky 双语翻译 {{ e.data.version }}</h3>{{ e.templateContent | safe }}</div>
+    </div>
+    {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<div class="tr-foot">
+  <a href="/#works" class="inline">全部作品</a>
+  <a href="mailto:hi@tangzhihong.com" class="inline">反馈与建议</a>
+</div>

@@ -1,0 +1,100 @@
+---
+layout: base.njk
+title: ClearSky
+description: ClearSky 独立工作室：一人 + AI，做自己需要的工具。
+permalink: /
+---
+<header id="top" class="hero">
+  <h1>不会写代码，<br><span class="hl">但知道自己要什么</span></h1>
+  <p class="lead">ClearSky 是一个人的工作室。我用 AI 做自己需要的工具——日记、语音输入、双语翻译、公众号排版。没有广告，不收集数据，大多数免费。</p>
+  <p class="sub">五个工具在线 · 持续更新 · <a href="/blog/why-i-build.html" class="inline">为什么做这些</a></p>
+</header>
+
+<section id="works" class="section stack">
+  <h2 class="h2">作品</h2>
+  <div>
+    {%- for p in products %}
+    <a href="{{ p.url }}" class="row">
+      <span class="t">{{ p.name }}</span>
+      <span class="d"><span>{{ p.tagline }}</span><span class="small">{{ p.meta }}</span></span>
+    </a>
+    {%- endfor %}
+  </div>
+</section>
+
+<section id="updates" class="band">
+  <div class="cols">
+    <div class="col-head">
+      <h2 class="h2">最近更新</h2>
+      <p>每一次更新都来自真实使用中的痒点。</p>
+      <a href="/changelog/" class="inline">全部更新日志</a>
+    </div>
+    <div class="feed">
+      {%- for e in collections.changelogDesc | take(4) %}
+      {%- set pr = e.data.product | product(products) %}
+      <div class="item">
+        <time datetime="{{ e.date | isoDate }}">{{ e.date | dotDate }}</time>
+        <p><strong>{{ pr.short }} {{ e.data.version | stripV }}</strong>　{{ e.templateContent | listItems | firstItem }}</p>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section id="story" class="story cols">
+  <h2 class="h2">故事</h2>
+  <div class="body">
+    <p>我是一名普通的保险公司员工，不是程序员。2023 年学 Python 没坚持下来；2026 年我做出了五个产品，两个上了 App Store。</p>
+    <p>用了很久的日记 App 不再维护，卡顿到打不开——自己造了一个。跟 AI 对话全靠打字，效率太低，现有语音输入法又不信任——又造了一个。</p>
+    <p>我给自己的定位从来不是程序员，而是产品经理。AI 是我的搭档。产品会被更好的产品替代，但故事不会。</p>
+    <p class="more"><a href="/blog/why-i-build.html" class="inline">读完整的故事：不会写代码的人，为什么做出了三个产品</a></p>
+  </div>
+</section>
+
+<section id="writing" class="section cols">
+  <div class="col-head">
+    <h2 class="h2">文章</h2>
+    <p>一个非程序员的造物笔记。不定期更新。</p>
+  </div>
+  <div>
+    {%- for p in collections.posts | reverse %}
+    <a href="{{ p.url }}" class="row dated">
+      <time class="date" datetime="{{ p.date | isoDate }}">{{ p.date | dotDate }}</time>
+      <span class="t">{{ p.data.title }}</span>
+    </a>
+    {%- endfor %}
+  </div>
+</section>
+
+<section id="elsewhere" class="section stack" style="padding-bottom:64px">
+  <div class="elsewhere-head">
+    <h2 class="h2">在别处</h2>
+    <span>公众号和小红书，扫码或搜名字都能找到。</span>
+  </div>
+  <div class="three">
+    <div class="qr">
+      <img src="/assets/qr-tang.png" alt="唐志宏 公众号二维码" width="120" height="120">
+      <div class="txt">
+        <span class="name">唐志宏</span>
+        <span class="what">保险行业观察。用公开数据把这个行业讲清楚。</span>
+        <span class="small">微信公众号 · 扫码关注</span>
+      </div>
+    </div>
+    <div class="qr">
+      <img src="/assets/qr-xingchen.png" alt="通往星辰大海 公众号二维码" width="120" height="120">
+      <div class="txt">
+        <span class="name">通往星辰大海</span>
+        <span class="what">我的开发日志。用 AI 做产品的真实过程，踩过的坑也写。</span>
+        <span class="small">微信公众号 · 扫码关注</span>
+      </div>
+    </div>
+    <div class="qr">
+      <img src="/assets/qr-xhs.png" alt="ClearSky 开发日志 小红书二维码" width="120" height="120">
+      <div class="txt">
+        <span class="name">ClearSky 开发日志</span>
+        <span class="what">图文和短视频版的开发日志。</span>
+        <span class="small">小红书 · 号 5941564711</span>
+      </div>
+    </div>
+  </div>
+</section>

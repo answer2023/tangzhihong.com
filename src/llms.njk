@@ -1,0 +1,28 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# ClearSky
+
+> {{ site.description }}
+
+## 作品
+
+{% for p in products -%}
+{%- set href = (site.url + p.url) if p.url.startsWith("/") else p.url -%}
+- [{{ p.name }}]({{ href }})：{{ p.tagline }}{% if p.slug == "jotbee" %} App Store：https://apps.apple.com/app/id6761894417 ；英文站：https://freejournal.app/{% endif %}
+{% endfor %}
+## 文章
+
+{% for p in collections.posts | reverse -%}
+- [{{ p.data.title }}]({{ site.url }}{{ p.url }})：{{ p.data.description }}
+{% endfor %}
+## 更新日志
+
+- [全部更新日志]({{ site.url }}/changelog/)
+
+## 在别处
+
+- 微信公众号「唐志宏」：保险行业观察
+- 微信公众号「通往星辰大海」：开发日志
+- 小红书「ClearSky 开发日志」：号 5941564711
