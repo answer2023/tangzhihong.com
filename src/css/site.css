@@ -91,12 +91,20 @@ h1,h2,h3,p,ul,ol,blockquote,figure{margin:0}
 .qr .name{font-family:var(--serif);font-weight:600;font-size:var(--fs-20);color:var(--blue)}
 .qr .what{font-size:16px;line-height:1.7}
 
+.elsewhere-social{display:flex;align-items:center;gap:12px;padding-top:20px;border-top:1px solid var(--rule);font-size:var(--fs-15);color:var(--muted)}
+.elsewhere-social a{display:inline-flex;align-items:center;gap:8px;color:var(--ink);transition:color 140ms ease-out}
+.elsewhere-social a:hover{color:var(--blue)}
+.elsewhere-social svg{display:block;flex:none}
+
 /* footer */
 .site-foot{max-width:960px;margin:0 auto;padding:0 40px 56px}
 .site-foot .in{border-top:1px solid var(--yellow);padding-top:28px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:var(--fs-14);color:var(--muted)}
 .site-foot .l{display:flex;flex-direction:column;gap:6px}
 .site-foot .l span:first-child{color:var(--ink)}
-.site-foot .r{display:flex;gap:24px;flex-wrap:wrap}
+.site-foot .r{display:flex;gap:24px;flex-wrap:wrap;align-items:center}
+.social-icon{display:inline-flex;align-items:center;color:var(--muted);transition:color 140ms ease-out}
+.social-icon:hover{color:var(--blue)}
+.social-icon svg{display:block}
 .pad-top{padding-top:96px}
 
 /* ---------- pages (blog index / changelog / 404) ---------- */
