@@ -9,6 +9,13 @@
 <meta name="color-scheme" content="light">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta property="og:type" content="{% if tags and "post" in tags %}article{% else %}website{% endif %}">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:title" content="{% if title and page.url != "/" %}{{ title }}{% else %}{{ site.name }} · 一个人的工作室{% endif %}">
+<meta property="og:description" content="{{ description or site.description }}">
+<meta property="og:image" content="{{ site.url }}/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="/feed.xml">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/serif-900-core.woff2">
 <link rel="stylesheet" href="/css/fonts.css">
