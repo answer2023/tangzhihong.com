@@ -18,8 +18,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="/feed.xml">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/serif-900-core.woff2">
-<link rel="stylesheet" href="/css/fonts.css">
-<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/fonts.css?v={{ cssVersion }}">
+<link rel="stylesheet" href="/css/site.css?v={{ cssVersion }}">
 {% if page.url == "/" %}{% include "ld-home.njk" %}{% endif %}
 {% if tags and "post" in tags %}{% include "ld-post.njk" %}{% endif %}
 </head>
