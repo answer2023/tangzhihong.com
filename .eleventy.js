@@ -77,32 +77,9 @@ module.exports = function (eleventyConfig) {
     return `${title.slice(0, i + 1)}<br><span class="hl">${title.slice(i + 1)}</span>`;
   });
 
-  // 保险观察：系列查找、表格外包一层可横向滚动
+  // 保险观察：系列查找
   eleventyConfig.addFilter("bySeries", (id, list) => list.find((s) => s.id === id) || {});
   eleventyConfig.addFilter("inSeries", (posts, id) => (posts || []).filter((p) => p.data.series === id).sort((a, b) => a.data.no - b.data.no));
-  // 表格按列数给类名；短数字单元格不折行；超过 2 列在手机上可横滑
-  eleventyConfig.addFilter("wrapTables", (h) => String(h).replace(/<table>([\s\S]*?)<\/table>/g, (_, t) => {
-    const cols = (t.split("</tr>")[0].match(/<th/g) || []).length;
-    t = t.replace(/<td([^>]*)>([^<]{1,12})<\/td>/g, (m, a, x) => (/^[约少\d.,%—–\-+／/万亿港美日元年月 ]+$/.test(x) ? `<td${a} class="n">${x}</td>` : m));
-    return `<div class="tbl c${Math.min(cols, 4)}" tabindex="0" role="region" aria-label="表格，可左右滑动"><table>${t}</table></div>`;
-  }));
-  // 标题：有「：」就在最后一个冒号后断行，黄底只给冒号后；否则按第一个「，」
-  eleventyConfig.addFilter("h1ins", (t) => {
-    let i = t.lastIndexOf("：");
-    if (i === -1) i = t.indexOf("，");
-    if (i === -1) return `<span class="hl">${t}</span>`;
-    const head = t.slice(0, i + 1).split(/(?<=[，：])/).map((x) => `<span class="ph">${x}</span>`).join("");
-    return `${head}<br><span class="hl">${t.slice(i + 1)}</span>`;
-  });
-  eleventyConfig.addFilter("h2num", (h) => String(h).replace(/<h2>(\d\d)　([\s\S]*?)<\/h2>/g, '<h2 class="nh"><span class="no">$1</span><span>$2</span></h2>'));
-  // 同系列超过 6 篇时，只列当前篇前后各 2 篇
-  eleventyConfig.addFilter("around", (list, url) => {
-    if (list.length <= 6) return list;
-    const i = list.findIndex((p) => p.url === url);
-    const a = Math.max(0, Math.min(i - 2, list.length - 5));
-    return list.slice(a, a + 5);
-  });
-  eleventyConfig.addFilter("neighbor", (list, url, d) => list[list.findIndex((p) => p.url === url) + d]);
   eleventyConfig.addPassthroughCopy("src/insurance/img");
 
   // collections
