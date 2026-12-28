@@ -1,0 +1,13 @@
+---
+layout: base.njk
+bodyClass: wxpage
+---
+{%- set s = series | bySeries(seriesList) -%}
+{%- set list = collections.insurance | inSeries(series) -%}
+{%- set box %}<nav class="wx-series" aria-label="同系列文章"><p><span class="tag">「{{ s.name }}」系列</span></p>{% for p in list %}{% if p.url == page.url %}<p class="cur" aria-current="page"><b>第{{ p.data.no }}篇</b>{{ p.data.title }}</p>{% else %}<p><a href="{{ p.url }}"><b>第{{ p.data.no }}篇</b>{{ p.data.title }}</a></p>{% endif %}{% endfor %}</nav>{% endset -%}
+<article class="wx">
+  <header><h1>{{ title }}</h1>
+  <p class="meta"><span>唐志宏</span>{{ date | dotDate }}</p></header>
+  {{ content | replace("<!--SERIES-->", box) | safe }}
+  <footer><a href="/insurance/">全部保险文章</a><span>首发于微信公众号「唐志宏」</span></footer>
+</article>

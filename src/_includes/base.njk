@@ -23,7 +23,7 @@
 {% if page.url == "/" %}{% include "ld-home.njk" %}{% endif %}
 {% if tags and "post" in tags %}{% include "ld-post.njk" %}{% endif %}
 </head>
-<body>
+<body{% if bodyClass %} class="{{ bodyClass }}"{% endif %}>
 <div class="wrap">
 <nav class="nav" aria-label="主导航">
   <a href="/" class="brand"><i></i>ClearSky</a>
