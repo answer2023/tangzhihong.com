@@ -1,0 +1,23 @@
+---
+layout: base.njk
+title: 保险观察
+description: 用公开数据，把保险这个行业讲清楚。
+permalink: /insurance/
+nav: insurance
+---
+<div class="page ins-index">
+  <div class="page-head">
+    <h1 class="h1-page"><span class="hl">保险观察</span></h1>
+    <p>用公开数据，把保险这个行业讲清楚。每篇都附资料来源，不推介产品。首发于微信公众号「唐志宏」。</p>
+    <nav class="chips ins-chips" aria-label="系列">{% for s in seriesList %}{% set n = (collections.insurance | inSeries(s.id)).length %}{% if n %}<a href="#{{ s.id }}"><span class="inline">{{ s.name }}</span> {{ n }}</a>{% endif %}{% endfor %}</nav>
+  </div>
+  {%- for s in seriesList %}{% set list = collections.insurance | inSeries(s.id) %}{% if list.length %}
+  <section class="cols ins-series" id="{{ s.id }}">
+    <div class="col-head"><h2 class="h2">{{ s.name }}</h2><p>{{ s.desc }}</p></div>
+    <div>
+      {%- for p in list %}
+      <a href="{{ p.url }}" class="row dated"><span class="date">第{{ p.data.no }}篇</span><span class="d"><span class="t">{{ p.data.title }}</span><span class="desc">{{ p.data.description }}</span></span></a>
+      {%- endfor %}
+    </div>
+  </section>{% endif %}{% endfor %}
+</div>

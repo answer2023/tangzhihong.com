@@ -17,6 +17,11 @@ eleventyExcludeFromCollections: true
 {% for p in collections.posts | reverse -%}
 - [{{ p.data.title }}]({{ site.url }}{{ p.url }})：{{ p.data.description }}
 {% endfor %}
+## 保险观察
+
+{% for p in collections.insurance -%}
+- [{{ p.data.title }}]({{ site.url }}{{ p.url }})：{{ p.data.description }}
+{% endfor %}
 ## 更新日志
 
 - [全部更新日志]({{ site.url }}/changelog/)

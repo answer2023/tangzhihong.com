@@ -51,6 +51,22 @@ permalink: /
   </div>
 </section>
 
+<section id="insurance" class="section cols">
+  <div class="col-head">
+    <h2 class="h2">保险观察</h2>
+    <p>我的本行。用公开数据把这个行业讲清楚，每篇附资料来源。</p>
+    <a href="/insurance/" class="inline">全部保险文章（{{ collections.insurance.length }}篇）</a>
+  </div>
+  <div>
+    {%- for p in collections.insurance | take(3) %}
+    <a href="{{ p.url }}" class="row dated">
+      <time class="date" datetime="{{ p.date | isoDate }}">{{ p.date | dotDate }}</time>
+      <span class="t">{{ p.data.title }}</span>
+    </a>
+    {%- endfor %}
+  </div>
+</section>
+
 <section id="writing" class="section cols">
   <div class="col-head">
     <h2 class="h2">文章</h2>

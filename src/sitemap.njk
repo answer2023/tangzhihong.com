@@ -9,6 +9,10 @@ eleventyExcludeFromCollections: true
   {%- for p in collections.posts | reverse %}
   <url><loc>{{ site.url }}{{ p.url }}</loc><lastmod>{{ p.date | isoDate }}</lastmod></url>
   {%- endfor %}
+  <url><loc>{{ site.url }}/insurance/</loc></url>
+  {%- for p in collections.insurance %}
+  <url><loc>{{ site.url }}{{ p.url }}</loc><lastmod>{{ p.date | isoDate }}</lastmod></url>
+  {%- endfor %}
   <url><loc>{{ site.url }}/changelog/</loc></url>
   <url><loc>{{ site.url }}/translate/</loc></url>
   <url><loc>{{ site.url }}/privacy.html</loc></url>
