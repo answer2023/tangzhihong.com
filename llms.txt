@@ -15,6 +15,41 @@
 - [浅谈书法审美](https://tangzhihong.com/blog/calligraphy-aesthetics.html)：书法的审美不是“好看不好看”一句话能说完：从用笔、结体、章法、墨法到气韵，再到楷行草隶篆各自的尺度。
 - [不会写代码的人，为什么做出了三个产品](https://tangzhihong.com/blog/why-i-build.html)：一个非计算机专业的人，如何用 AI 做出三个产品——JotBee、VoiceBee 与基金诊断的完整故事。
 
+## 保险观察
+
+- [团队能带几层？新加坡规定最多三层](https://tangzhihong.com/insurance/sg-three-tiers.html)：哪几条渠道在卖，团队层级怎么管，挖角和转保有什么规矩。
+- [佣金分几年发？新加坡首年最多55%](https://tangzhihong.com/insurance/sg-commission-spread.html)：佣金怎么分、顾问怎么考核，十年里出现了哪些绕道。
+- [终身、储蓄、年金、危疾：分红兑现差多少？](https://tangzhihong.com/insurance/hk-fulfilment-by-product.html)：把分红实现率按产品类型拆开，看四类产品的差别。
+- [国家保什么、商业险补什么：新加坡的保障分工](https://tangzhihong.com/insurance/sg-public-and-private.html)：哪些风险由国家兜着，哪些交给商业保险，保险公司倒了谁来赔。
+- [人均寿险支出1.1万新元：新加坡寿险百年](https://tangzhihong.com/insurance/sg-100-years.html)：一个六百多万人的市场，把卖保险的规矩写成了数字。
+- [买了香港保险，理赔要不要跑香港？](https://tangzhihong.com/insurance/hk-claims.html)：理赔要不要专门跑一趟，被拒赔了人在内地能找谁。
+- [香港保单的信息，会被交换回内地吗？](https://tangzhihong.com/insurance/hk-information-exchange.html)：规则怎么运作、信息走到哪里、哪些地方还没有定论。
+- [卖保险最怕误导，香港设了8道关](https://tangzhihong.com/insurance/hk-eight-gates.html)：从一张保单怎么卖出去讲起，看香港设了几道关，每道关防的是什么。
+- [香港保险公司倒了，保单谁来兜底？](https://tangzhihong.com/insurance/hk-policyholder-protection.html)：香港还没有寿险保障基金，但有好几层保护。拟议的计划每张保单最多赔100万港元。
+- [香港分红险：演示的回报，兑现了几成？](https://tangzhihong.com/insurance/hk-dividend-fulfilment.html)：逐条整理香港保险公司公布的分红实现率，看演示的回报最后兑现了多少。
+- [一年628亿：内地人在香港买了什么保险](https://tangzhihong.com/insurance/hk-62-8-billion.html)：内地访客在香港买了多少保险，买的东西又怎样从重疾变成终身寿险。
+- [保户一分不亏，883亿新台币谁买单？](https://tangzhihong.com/insurance/failure-taiwan.html)：台湾地区四家寿险公司被接管，保单全部承接。代价是什么，谁在付。
+- [保险公司没倒，保单为什么也缩水？](https://tangzhihong.com/insurance/failure-uk.html)：公平人寿从来没有破产，保单却缩了水，最后由政府拿钱赔。
+- [保险公司倒了，州保障协会能兜多少？](https://tangzhihong.com/insurance/failure-us.html)：美国给每个人划一条美元线。这条线在哪，谁会被卡在线外。
+- [保险公司倒了，一张终身寿险亏多少？](https://tangzhihong.com/insurance/failure-japan.html)：日本七家寿险公司破产后，保单没有作废。持有到原回本年再退保，要亏多少。
+- [台湾地区寿险给大陆个险的6条启示](https://tangzhihong.com/insurance/tw-six-lessons.html)：四个市场放在一起对照，再把五篇收拢为六条启示。
+- [卖保险的人，是员工还是承揽人？](https://tangzhihong.com/insurance/tw-employee-or-contractor.html)：劳动合同还是承揽合同，台湾地区争了十几年，至今仍在一宗宗官司里继续。
+- [银行卖了四成保单：业务员、银行、保经代三分天下](https://tangzhihong.com/insurance/tw-three-channels.html)：银行和保经代崛起之后，寿险公司自己的业务员处在什么位置。
+- [高利率保单与防疫保单：两张迟到的账单](https://tangzhihong.com/insurance/tw-two-bills.html)：承诺定价不足，账单迟早会来。这两张账单怎么来的，最后谁付了钱。
+- [人均2.6张保单：台湾地区寿险60年](https://tangzhihong.com/insurance/tw-60-years.html)：六十多年五个阶段，增长的动力从业务员换成了银行。
+- [英国寿险给中国个险的6条启示](https://tangzhihong.com/insurance/uk-six-lessons.html)：自动加入、养老金自由、私募收购之后，六条启示收拢整个系列。
+- [取消佣金13年：英国卖保险的人去了哪](https://tangzhihong.com/insurance/uk-commission-ban.html)：2012年底英国取消投资和养老产品佣金，顾问改向客户收费，之后发生了什么。
+- [赔偿115亿英镑：英国寿险的两次失信](https://tangzhihong.com/insurance/uk-mis-selling.html)：个人养老金错售、公平人寿停业：一次出在销售，一次出在承诺。
+- [英国寿险300年：从上门收费到养老金](https://tangzhihong.com/insurance/uk-300-years.html)：现代寿险的发源地，三百年里经历了什么，又为什么变成一个养老金行业。
+- [美国寿险给中国个险的6条启示](https://tangzhihong.com/insurance/us-six-lessons.html)：利率、年金、私募资本改写了产品和渠道。六条启示收拢整个系列。
+- [100个新人，4年后只剩15个：美国怎么留人？](https://tangzhihong.com/insurance/us-agents-retention.html)：美国寿险公司的职业代理人怎么组织、怎么挣钱、怎么留人。
+- [赔付超40亿美元：美国寿险的两场信任危机](https://tangzhihong.com/insurance/us-trust-crises.html)：先是数十家寿险公司破产，接着是大公司销售误导，换来了哪些规则。
+- [美国寿险260年：一半保费来自年金](https://tangzhihong.com/insurance/us-260-years.html)：从互助起家到年金为王，美国寿险业首先是一个养老金融行业。
+- [日本寿险140年：三十年风雨之后，为什么还是“人”在卖保险？](https://tangzhihong.com/insurance/jp-140-years.html)：日本寿险业一百四十多年走过五个阶段，个人营销为何仍是家庭买寿险的第一渠道。
+- [取消提成、连年加薪：日本20多万保险营销员靠什么留住？](https://tangzhihong.com/insurance/jp-sales-force.html)：日本营业职员是公司雇员，收入从提成走向固定工资加奖金，增员由公司负责。
+- [一份保单被砍掉58%：日本七家寿险公司是怎么倒下的](https://tangzhihong.com/insurance/jp-seven-failures.html)：1997年到2001年，七家寿险公司相继破产。倒下的做错了什么，活下来的做对了什么。
+- [日本保险三十年巨变，给中国个险渠道的六条启示](https://tangzhihong.com/insurance/jp-six-lessons.html)：日本家庭买的保险变了，买保险的地方也变了。六条启示收拢整个系列。
+
 ## 更新日志
 
 - [全部更新日志](https://tangzhihong.com/changelog/)
