@@ -16,7 +16,7 @@ nav: insurance
     <div class="col-head"><h2 class="h2">{{ s.name }}</h2><p>{{ s.desc }}</p></div>
     <div>
       {%- for p in list %}
-      <a href="{{ p.url }}" class="row dated"><span class="date">第{{ p.data.no }}篇</span><span class="d"><span class="t">{{ p.data.title }}</span><span class="desc">{{ p.data.description }}</span></span></a>
+      <a href="{{ p.url }}" class="row dated"><span class="date">{% if p.data.label %}{{ p.data.label }}{% else %}第{{ p.data.no }}篇{% endif %}</span><span class="d"><span class="t">{{ p.data.title }}</span><span class="desc">{{ p.data.description }}</span></span></a>
       {%- endfor %}
       {%- if s.id == "hk" %}
       <a href="https://hkfr.tangzhihong.com/" class="row dated"><span class="date">工具</span><span class="d"><span class="t">分红实现率查询（仅限本人访问）</span><span class="desc">个人研究用的资料库，需要登录，不对外开放。</span></span></a>
